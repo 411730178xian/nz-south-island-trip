@@ -85,4 +85,4 @@ The five pages (`data-page` values match `<section id="page-*">` ids):
 
 ## Deployment
 
-Static GitHub Pages site deployed from `main` branch, `/ (root)`, at `https://411730178xian.github.io/nz-south-island-trip/`. Command-line `git push` fails in this environment (`fatal: could not read Username for 'https://github.com'` — no CLI credential helper); the user pushes manually via GitHub Desktop after commits are made here.
+Static GitHub Pages site deployed from `main` branch, `/ (root)`, at `https://411730178xian.github.io/nz-south-island-trip/`. Command-line `git push` previously failed in this environment (`fatal: could not read Username for 'https://github.com'` — no CLI credential helper), requiring the user to push manually via GitHub Desktop after commits were made here. As of 2026-12-02, `git push` works directly from this environment — push after committing unless the user says otherwise.
