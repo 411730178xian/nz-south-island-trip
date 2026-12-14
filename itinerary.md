@@ -46,12 +46,12 @@
 ### Day 1｜12/19（六）｜抵達基督城
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-43.5269317,172.6327850&waypoints=-43.533914,172.634001&travelmode=driving)
 - ✈️ **去程航班（國泰航空，經香港轉機）**
-  - 🎫 國泰訂位代號 **DALR3W**（2026/12/11 國泰行前通知信，收件人為妹妹；若家人是分開訂票，請各自確認自己的代號）
+  - 🎫 國泰訂位代號 〔見紙本〕（2026/12/11 國泰行前通知信，收件人為妹妹；若家人是分開訂票，請各自確認自己的代號）
   - 12/18（五）13:20 台北桃園機場 T1 起飛 → CX495 → 15:25 抵達香港 T1（飛行 2h05m）
   - 香港轉機 5h15m（免提領行李、免重新託運）
   - 12/18（五）20:40 香港起飛 → CX119 → **12/19（六）12:50 抵達基督城**（飛行 11h10m，經濟艙約 HK$7,719/人）
 - 13:30 前後 領行李 → 打電話叫 Apex 接駁車 → 到機場外租車站取車（預約取車時間 **14:30**）　`📌已訂`
-  - 🚗 **Apex｜Hyundai Santa Fe 或類似車型（大型 SUV）**：透過 cars.booking.com 預訂，Booking.com 訂單編號 **716847727**／Apex 確認碼 **4224601**；主要登記駕駛 **Wen pin Hsu（爸爸）**；自排、4門、5人座、無里程上限；租期 15 天（12/19 14:30 取車 → 1/3 12:30 還車）
+  - 🚗 **Apex｜Hyundai Santa Fe 或類似車型（大型 SUV）**：透過 cars.booking.com 預訂，Booking.com 訂單編號 〔見紙本〕／Apex 確認碼 〔見紙本〕；主要登記駕駛 **Wen pin Hsu（爸爸）**；自排、4門、5人座、無里程上限；租期 15 天（12/19 14:30 取車 → 1/3 12:30 還車）
   - 📞 **取車流程**：領完行李後撥 Apex 免付費專線 **0800 400 121**（或 +64 3 667 4238），告知已準備好搭接駁車 → 穿過航廈、經過登機報到櫃檯，從 **1 號或 2 號門**出去 → 接駁車上車處在右側 **Air New Zealand 標誌下方**
   - 📍 租車站：Apex, 28 Ron Guthrie Road, Christchurch 8053（地圖上拼作 Ron Guthrey Road）
   - 💰 已付 **TWD 61,932**（車輛租金 TWD 54,505＋RentalCover Full Protection 全險 TWD 7,427），約 NZD 3,476（以 Trip.com 報價匯率 NZD1,000≈TWD17,816 換算，實際以信用卡帳單為準）
@@ -67,8 +67,8 @@
 - 💤 台紐時差僅 5 小時，中午抵達已有充分時間休息，隔天可正常出發
 - 🏨 住宿：**Luxury 2 Bedroom CBD Apartment with Free Parking**（64 Kilmore Street, Christchurch 8013）　`📌已訂`
   - ⏰ 入住 12/19 15:00–24:00／退房 12/20 10:00 前；住宿電話 +64 21 0251 8722（確認信資料）
-  - 兩臥室公寓，1晚共NZD506（Booking.com確認碼6855909780，PIN碼9569），含免費停車；**不可退款**（取消/更改/未入住需付全額）；已排程2026/11/17自信用卡（末四碼6641）扣款NZD505.74
-  - ⚠️ **原訂的 Simply The Best CBD 3 Mins Plus Garage 因房東表示無空房已取消改訂**，訂單編號6342378756已失效
+  - 兩臥室公寓，1晚共NZD506（Booking.com確認碼〔見紙本〕，PIN碼〔見紙本〕），含免費停車；**不可退款**（取消/更改/未入住需付全額）；已排程2026/11/17自信用卡（末四碼6641）扣款NZD505.74
+  - ⚠️ **原訂的 Simply The Best CBD 3 Mins Plus Garage 因房東表示無空房已取消改訂**，訂單編號〔見紙本〕已失效
 
 ### Day 2｜12/20（日）｜Christchurch → Moeraki → 奧瑪魯藍企鵝
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-45.110276,170.980177&waypoints=-44.3826,171.2509%7C-45.348104,170.826589%7C-45.3592,170.8555%7C-45.075632,170.987312&travelmode=driving)
@@ -90,7 +90,7 @@
 - 15:00–16:00 ⭐ **推薦**：**Steampunk HQ**（維多利亞古蹟區北端，導航搜尋「Steampunk HQ」；約 10:00–16:00，成人約 NZ$15，各來源時間略有出入）——Oamaru 招牌主題館，逛完順路走古蹟街區
 - 🍽️ 晚餐（18:00–19:20）⭐ **推薦**：**The Last Post**（12 Thames Street，週日 11:30–22:00）——古蹟區多家餐廳週日公休（Cucina、Bangkok Recipe），此店週日有營業，距企鵝園約 1.5 km；備案 Star and Garter（Thames Street，週日約 9:00–20:30）
 - 藍企鵝棲息地觀賞：**Premium Entry，20:45 開始**　`📌已訂`
-  - 4人合計**NZ$280.00**（NZ$70/人，較公開牌價Premium NZ$63/人略高，以實際扣款為準），訂單編號**340875**（交易編號531270）
+  - 4人合計**NZ$280.00**（NZ$70/人，較公開牌價Premium NZ$63/人略高，以實際扣款為準），訂單編號〔見紙本〕（交易編號〔見紙本〕）
   - 🎟️ [官方預訂 penguins.co.nz](https://www.penguins.co.nz/)
   - 📍 地點：17 Waterfront Road, South Hill, Oamaru 9400
   - 🅿️ 現場有兩個免費停車場（一般車輛＋露營車/遊覽車專用大車格）
@@ -98,7 +98,7 @@
   - ⚠️ 因HPAI（禽流感）防疫措施，入園前需使用現場洗腳消毒站
   - ⚠️ 全程禁止閃光燈、禁止手機手電筒、禁止觸摸企鵝
 - 🏨 住宿：**Tyne above Town**（Jodie出租，Airbnb）　`📌已訂`
-  - 1晚，HKD$1,823.88（Airbnb訂單編號B22963430），房東Jodie（+64 27 330 0669）
+  - 1晚，HKD$1,823.88（Airbnb訂單編號〔見紙本〕），房東Jodie（+64 27 330 0669）
   - ⏰ 入住 16:00 後／退房 12/21 10:00 前（Airbnb 確認信）
 
 ### Day 3｜12/21（一）｜長途轉場前往蒂阿瑙（沿途打卡）
@@ -119,14 +119,14 @@
 - 💡 **彈性選項：Te Anau 鳥類保護區（Punanga Manu o Te Anau）**——DOC 管理，白天開放、免費入場（現場有捐款箱），可近距離看紐西蘭特有、不會飛的 **takahē（南秧雞）**；在湖畔，距 DOC Fiordland 國家公園遊客中心車程約 2 分鐘／步行約 20 分鐘，有廁所；適合抵達後到 18:30 螢火蟲洞報到前的空檔。DOC 官網註明近期已調整部分物種與導覽方式
 - 🍽️ 晚餐（17:15–18:15，須在 18:30 螢火蟲洞報到前吃完）⭐ **推薦**：**The Ranch Bar & Grill**（111 Town Centre，Fiordland 官方旅遊網列每天 11:00 起營業）——週一有開（The Fat Duck 週一、二公休），位於鎮中心離報到處近
 - 19:00–21:15：Te Anau Glowworm Caves 螢火蟲洞船遊　`📌已訂`
-  - 4人合計NZ$616.00（含Fiordland Highlights套票20%折扣），RealNZ訂單編號**378570827**
+  - 4人合計NZ$616.00（含Fiordland Highlights套票20%折扣），RealNZ訂單編號〔見紙本〕
   - 📍 報到／集合處：RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau（現場免費停車）
   - ⏰ 建議開船前**30分鐘**到蒂阿瑙遊客中心辦理登船手續
   - 🎒 建議攜帶：防滑鞋/靴、防水夾克、保暖抓絨外套、防曬/太陽鏡、驅蟲劑、個人藥品
   - ⚠️ 洞穴內禁止攝影錄像；進入需稍微彎腰並攀爬部分台階；有一段時間需保持安靜；無預訂午餐選項需自備；現場**不收現金**
 - 🏨 住宿：**The Village Inn Hotel Te Anau**（田園假日酒店，24 Mokoroa Street）　`📌已訂`
-  - 高級雙床房，2晚共TWD14,898（Trip.com訂單編號1359047395021619），⚠️飯店房型無廚房，不可自煮
-  - ⏰ 入住 12/21 15:00–21:00（21:00 後才到需提前 1 天致電）／退房 12/23 09:00–10:00；電話 +64 27 344 0225；酒店確認號 EXP-2552324010
+  - 高級雙床房，2晚共TWD14,898（Trip.com訂單編號〔見紙本〕），⚠️飯店房型無廚房，不可自煮
+  - ⏰ 入住 12/21 15:00–21:00（21:00 後才到需提前 1 天致電）／退房 12/23 09:00–10:00；電話 +64 27 344 0225；酒店確認號 〔見紙本〕
   - 房型為 2 張大床；房價不含早餐（飯店自助早餐 07:30–09:00，成人 NZ$33/人，現場付費）
 
 ### Day 4｜12/22（二）｜米佛峽灣一日遊
@@ -141,7 +141,7 @@
 - ⏰ 官方建議：Te Anau→Milford Sound車程約2小時，抵達後再預留**45分鐘至1小時**停車並步行至Milford Sound Visitor Terminal，開船前20分鐘完成報到
   - 🅿️ 停車資訊：離遊客中心最近的收費停車場步行約5-10分鐘（NZD10/小時）；Deepwater Basin Road有免費停車場，穿過森林步道步行約20分鐘可達
 - 13:00-15:00：米爾福德峽灣特色遊船　`📌已訂`
-  - 4人合計NZ$636.80（Fiordland Highlights套票20%折扣後價格），RealNZ訂單編號**378570829**
+  - 4人合計NZ$636.80（Fiordland Highlights套票20%折扣後價格），RealNZ訂單編號〔見紙本〕
   - 📍 報到處：Milford Sound Visitor Terminal（進入主入口後靠左RealNZ櫃檯）
   - ⚠️ 船上購買酒精飲品需出示護照正本證明年齡（國際駕照不被接受作為年齡證明）
 - 🍽️ 午餐：建議自備野餐（Te Anau 超市採買），亦可選 Milford 峽灣碼頭咖啡館
@@ -163,7 +163,7 @@
 - 下午：皇后鎮鎮中心、瓦卡蒂普湖濱散步，安頓入住（接下來連住 3 晚，不需再搬行李）
 - **14:30 報到，15:00–16:30：Coronet Peak 雙人飛行傘（SkyTrek）**　`📌已訂`
   - 🟡 **3人參加，1人不參加**（家人確認為刻意安排，非漏訂）
-  - SkyTrek訂單編號**#16574545**，購買日期2026/9/13
+  - SkyTrek訂單編號〔見紙本〕，購買日期2026/9/13
   - 📍 報到處：45 Camp Street, Queenstown（Skytrek Desk，位於Ziptrek Shop一樓內）
   - ⏰ **報到需在預約時間前30分鐘**（14:30），遲到可能被視為未到場、不予退款
   - ⚠️ 出發前務必上 [skytrek.co.nz](https://www.skytrek.co.nz/) 確認當日天候營運狀態（至少提前1小時查看）
@@ -179,7 +179,7 @@
   - ⚠️ **不接受座位訂位**，現場常需排隊20-60分鐘，取餐再等約20-30分鐘；建議電話先點餐再到店取（可跳過排隊），或避開尖峰（中午/晚餐時段），選下午時段人潮較少
   - 🔗 [官網 fergburger.com](https://www.fergburger.com/)
 - 🏨 住宿：**Awa Stunning Riverview Apartment**（Apt 16, 5 Powder Lane, Arthurs Point 9371；地圖上為 5 Powder Terrace）　`📌已訂`
-  - 連住3晚，HKD$13,196.68（付款排程2026/11/15扣款），Divine Property Management，Airbnb確認碼HMHYH9EF3C
+  - 連住3晚，HKD$13,196.68（付款排程2026/11/15扣款），Divine Property Management，Airbnb確認碼〔見紙本〕
   - ⏰ 入住 12/23 15:00 後／退房 12/26 10:00 前；房東電話 +64 21 242 3027（Airbnb 確認信）；入住方式請留意房東在 Airbnb App 的訊息
 
 ### Day 6｜12/24（四，平安夜）｜TSS Earnslaw 恩斯洛號＋Walter Peak 高地 BBQ 晚餐（連住第 2 晚）
@@ -194,7 +194,7 @@
   - 💡 窗邊座位可看到皇冠山脈倒映湖面，旺季建議先訂位：[官網 publickitchen.co.nz](https://www.publickitchen.co.nz/)
 - 16:10 建議從Arthurs Point住處出發前往Steamer Wharf（車程約7-10分鐘＋市區找車位緩衝，市中心無專屬停車位，Man Street/Church Street有停車場，Lake Esplanade有限免費車位，建議預留30分鐘找位）
 - 17:00-21:00：搭乘 **TSS Earnslaw 恩斯洛號百年蒸汽船**，橫渡瓦卡蒂普湖前往 Walter Peak 高地農場　`📌已訂`
-  - 4人合計NZ$876.00，RealNZ訂單編號**378570831**
+  - 4人合計NZ$876.00，RealNZ訂單編號〔見紙本〕
   - 📍 報到處：Beach Street, Queenstown, Otago 9300（Steamer Wharf碼頭）
   - ⏰ 建議開船前**20分鐘**到碼頭報到
   - 🍖 已於訂票備註註記：4人中1人不吃牛肉（無過敏）
@@ -214,7 +214,7 @@
   - 💡 Kawarau Bridge Bungy 已改排至 **Day8**（前往箭鎮／克倫威爾途中順路停靠）——因為 Kawarau Bungy Centre 聖誕節當天公休，無法在本日進行
   - 💡 **彈性選項：Glenorchy 一日往返**（沿瓦卡蒂普湖岸單程車程約 45–50 分鐘，來回連同停留約需 3–4 小時）——公認紐西蘭最美短程景觀公路之一，魔戒取景地、雪山湖景無敵；聖誕節當天鎮上店家可能沒開，主要是為了沿途風景，若想去建議這個下午幾乎整段時間都會用在這趟車程上，依心情決定
 - **約19:00–19:30 前往 Skyline Gondola 天際纜車**：Gondola + Christmas Dinner 套票　`📌已訂`
-  - 4人合計**NZ$1,036.00**（NZ$259/人），Skyline訂單編號**110591829**
+  - 4人合計**NZ$1,036.00**（NZ$259/人），Skyline訂單編號〔見紙本〕
   - 📍 纜車基地站：Brecon Street, Queenstown 9300（電話 +64 3 441 0101）
   - 🅿️ 基地站後方有立體停車場，憑當日有效纜車票可折抵20%（結帳前需至繳費機驗證車票）
   - ⚠️ **套票含3趟Luge，但聖誕節當天規定所有Luge須在21:00前完成**，晚餐訂位是21:30–23:00，故建議提早在19:00–19:30抵達，先悠閒騎完3趟Luge、逛纜車站，再回Stratosfare餐廳用餐，不要卡在官方標準建議的「訂位前45分鐘（20:45）抵達」，那樣會來不及騎Luge
@@ -236,7 +236,7 @@
 - **約14:45–15:00 Arrowtown → Kawarau Bridge Bungy Centre**（沿 SH6 順路，不繞路）
   - 🚗 約 10–15 分鐘｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Arrowtown&destination=Kawarau+Bridge+Bungy+Centre&travelmode=driving)
 - **15:15 報到，15:30 跳躍｜Kawarau Bungy with Media**　`📌已訂`
-  - 2人（成人）參加，合計**NZ$640.00**，AJ Hackett訂單號**3790518**（Booking ID **2552575**）
+  - 2人（成人）參加，合計**NZ$640.00**，AJ Hackett訂單號〔見紙本〕（Booking ID 〔見紙本〕）
   - 🎟️ [官方預訂 AJ Hackett - Kawarau Bungy Centre](https://www.bungy.co.nz/queenstown/kawarau-bungy-centre/kawarau-bridge-bungy/)
   - 📍 地址：State Highway 6 (SH6), Gibbston Valley, Queenstown
   - 🅿️ 現場免費停車（含露營車過夜車格）
@@ -251,7 +251,7 @@
 - 約18:45 抵達 Wanaka
 - 🍽️ 晚餐（約19:00）⭐ **推薦**（建議訂位）：**Francesca's Italian Kitchen**（93 Ardmore Street，約 12:00–15:00、17:00–21:00，03 443 5599）——Wanaka 人氣義式餐廳、列入米其林指南，可訂位，節禮日晚上較保險
 - 🏨 住宿：**Archway Motels & Chalets**（64 Hedditch Street, Wanaka）　`📌已訂`
-  - 標準家庭兩臥室公寓，2晚共TWD48,660（Trip.com訂單編號1359047394878824），12/24 14:00前可免費取消
+  - 標準家庭兩臥室公寓，2晚共TWD48,660（Trip.com訂單編號〔見紙本〕），12/24 14:00前可免費取消
   - ⏰ 入住 12/26 14:00 後／退房 12/28 08:30–10:00；電話 +64 3 443 7698；21:00 後才到需提前 2 天以電話或 Email 通知；辦理入住者須年滿 21 歲
 
 ### Day 9｜12/27（日）｜瓦納卡悠閒日
@@ -285,7 +285,7 @@
   - 地址：**4 Kitchener Drive, Aoraki/Mount Cook 7999, New Zealand**（電話 +64 21 193 1150）
   - 評分 9.0（302則評價）、免費泊車、共用廚房，距庫克山國家公園入口僅 570m
   - Bed in 4 Bed Dorm（4人共用1間4人房），每床NZD147.90，4人合計**NZD591.60**，⚠️不可退款（Non-Refundable OTA）
-  - 訂單編號1359046509949011（媽媽1床）／1359046509949014（其餘3人3床，確認號79141/79142/79143）
+  - 訂單編號〔見紙本〕（媽媽1床）／〔見紙本〕（其餘3人3床，確認號〔見紙本〕）
   - [Booking.com 查詢](https://www.booking.com/searchresults.html?ss=Haka+House+Hostel+Aoraki+Mount+Cook)
 
 ### Day 11｜12/29（二）｜塔斯曼冰河直升機健行 → 蒂卡波湖
@@ -298,7 +298,7 @@
 - 12:30 出發 → **Mount Cook Airport**（First Floor, Mount Cook Road, Aoraki Mount Cook Village South Canterbury 7999，距 Mt Cook Village 5km，車程約10分鐘，⚠️ 不是 Hermitage Hotel）
 - 13:00 check-in，**Tasman Glacier Heli-Hike**（Alpine Guides）　`📌已訂`
   - ⏰ 建議提前15分鐘抵達報到
-  - 4人合計NZ$3,980（NZ$995/人），Alpine Guides訂單編號**RQQCT97**
+  - 4人合計NZ$3,980（NZ$995/人），Alpine Guides訂單編號〔見紙本〕
   - 💳 **尚未付款**：確認信顯示 Balance NZ$3,980，於當天報到時刷卡（業者若擔心天候會在前一天聯絡）；電話 +64 3 435 1834
   - 🎟️ [官方預訂 Alpine Guides](https://alpineguides.co.nz/tasman-glacier-heli-hike)
   - ⏰ 總時長約 3 小時：2 趟直升機航程＋最多 2 小時冰上健行（配發冰爪、健行杖、保暖衣物），約 16:00 結束
@@ -313,7 +313,7 @@
   - 🚗 約 40 分鐘｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Lake+Tekapo&destination=Fairlie&travelmode=driving)
 - 🏨 住宿：**Modern Comfort | Fairlie, Mackenzie Country**（Erica出租，Airbnb，2房2衛＋完整廚房）　`📌已訂`
   - 地址：**28 Denmark Street, Fairlie 7925, New Zealand**
-  - 2晚（12/29 15:00後入住－12/31 11:00前退房），4人合計**HK$2,439.84**（約NZD529／約NT$9,857，2026/12/16扣款），Airbnb確認碼**HMDRM992C8**
+  - 2晚（12/29 15:00後入住－12/31 11:00前退房），4人合計**HK$2,439.84**（約NZD529／約NT$9,857，2026/12/16扣款），Airbnb確認碼〔見紙本〕
   - 房東Erica，+64 27 306 5365
 
 ### Day 12｜12/30（三）｜蒂卡波湖悠閒緩衝日
@@ -332,7 +332,7 @@
 - 16:30–18:00：湖畔散步、採買隔日零食，或車上小睡
 - 🍽️ 晚餐：👍 **Kohan Restaurant**（6 Rapuwai Lane，週日公休、12/30 週三有營業，+64 3 680 6688；蒂卡波湖畔人氣日式料理，與觀星集合點同一條路，湖景座位需提前訂位，需在22:45觀星團出發前用完餐），或 🛒 超市採買自煮
 - 22:45：**Silver River Stargazing Experience**（蒂卡波湖銀河觀星體驗，透過Klook訂購）　`📌已訂`
-  - 4人合計HK$2,367.4（含Satisfaction Guarantee保障方案），Klook訂單編號**ZPU276679**
+  - 4人合計HK$2,367.4（含Satisfaction Guarantee保障方案），Klook訂單編號〔見紙本〕
   - 📍 集合地點：**12 Rapuwai Lane, Lake Tekapo**（⚠️與Dark Sky Project的1 Motuariki Lane不同，是不同業者的私人農場觀星點，有免費接駁）
   - 內容：14吋望遠鏡觀測＋肉眼觀星導覽，小團體（上限10人），附贈保暖外套與個人合照
   - ⏰ **Klook 憑證寫明 22:30 集合**（接送地點：Kiwi Treasures／Lake Tekapo Information Centre，12 Rapuwai Lane），全程約 1 小時 15 分；現場出示 Klook 電子憑證（憑證號見本機列印版預訂總整理）
@@ -360,7 +360,7 @@
 - 🏨 住宿：**Gateway to Hagley Park - 2 Bed w/Carpark**（70 Brockworth Place unit 5, Riccarton）　`📌已訂`
   - ⏰ **入住時段 12/31 15:00–18:30**／退房 1/3 10:00；電子門鎖，密碼於抵達前 17 小時傳送；房東電話 +64 21 0808 9514
   - 💳 確認信寫明由 Booking.com 自動扣款（2026/9 寄信時顯示待付），出發前請在 Booking.com App 確認已扣款
-  - 連住3晚，兩臥室公寓，HK$6,412.18（約NZD1,356.04，Booking.com訂單編號5345513694），2026/12/25 23:59前可免費取消；離Hagley Park步行約5分鐘，避開CBD跨年人潮同時能看煙火
+  - 連住3晚，兩臥室公寓，HK$6,412.18（約NZD1,356.04，Booking.com訂單編號〔見紙本〕），2026/12/25 23:59前可免費取消；離Hagley Park步行約5分鐘，避開CBD跨年人潮同時能看煙火
   - [Booking.com 搜尋](https://www.booking.com/searchresults.html?ss=Christchurch%2C+New+Zealand) ｜ [Airbnb 搜尋](https://www.airbnb.com/s/Christchurch--New-Zealand/homes)
 
 ### Day 14｜1/1（五，元旦）｜Willowbank Wildlife Reserve（奇異鳥保護區）
@@ -375,7 +375,7 @@
   - ⏰ 開放 9:30–17:00，元旦正常營業（僅聖誕節公休）
 - 10:45：水獺餵食秀（約10-15分鐘，免費含於門票內）
 - **11:00–11:45：Guided Native Tour（奇異鳥導覽，保證看到奇異鳥）**　`📌已訂`
-  - 4人合計**NZ$216.00**（NZ$54/人，已含園區門票，不用再另外買一般門票），訂單編號**1115806**（B# 51642）
+  - 4人合計**NZ$216.00**（NZ$54/人，已含園區門票，不用再另外買一般門票），訂單編號〔見紙本〕（B# 〔見紙本〕）
   - 導覽走原生動物區，包含kea、kiwi、kaka、ruru等鳥類
   - ⚠️ 全程約45分鐘，行程可能受天候影響
 - 約11:45起：導覽結束，視體力與時間可留下來看鰻魚餵食（11:50）、暹羅吉本斯餵食（12:45）、凱亞餵食（13:00），皆免費含於門票內
@@ -435,16 +435,16 @@
 
 | 項目 | 每人 (NZD) | 4 人合計 (NZD) | 狀態／說明 |
 |---|---:|---:|---|
-| Ōamaru 藍企鵝 Premium Entry | 70 | 280 | `📌已訂`；訂單編號340875，Day2（12/20）20:45場次 |
-| Te Anau 螢火蟲洞＋Milford Signature Cruise 套票 | 約313 | 1,252.80 | `📌已訂`；螢火蟲洞NZ$616.00（訂單378570827）＋Milford峽灣NZ$636.80（訂單378570829，已含20%套票折扣） |
-| Walter Peak BBQ 晚餐 | 219 | 876 | `📌已訂`；RealNZ訂單編號378570831 |
-| Skyline Gondola＋3 Luge＋Christmas Dinner | 259 | 1,036 | `📌已訂`；訂單編號110591829，已含聖誕自助晚餐（取代原Day7晚餐預算） |
-| Tasman Glacier Heli-Hike | 995 | 3,980 | `📌已訂`；訂單編號RQQCT97，12/29 13:00場次；備案為 Tasman Glacier Explorers 冰河船（836起） |
-| Silver River Stargazing（蒂卡波湖銀河觀星體驗） | 約128 | 約514（HK$2,367.4） | `📌已訂`；Klook訂單編號ZPU276679，NZD為約略換算，實際以HKD刷卡金額為準 |
+| Ōamaru 藍企鵝 Premium Entry | 70 | 280 | `📌已訂`；訂單編號〔見紙本〕，Day2（12/20）20:45場次 |
+| Te Anau 螢火蟲洞＋Milford Signature Cruise 套票 | 約313 | 1,252.80 | `📌已訂`；螢火蟲洞NZ$616.00（訂單〔見紙本〕）＋Milford峽灣NZ$636.80（訂單〔見紙本〕，已含20%套票折扣） |
+| Walter Peak BBQ 晚餐 | 219 | 876 | `📌已訂`；RealNZ訂單編號〔見紙本〕 |
+| Skyline Gondola＋3 Luge＋Christmas Dinner | 259 | 1,036 | `📌已訂`；訂單編號〔見紙本〕，已含聖誕自助晚餐（取代原Day7晚餐預算） |
+| Tasman Glacier Heli-Hike | 995 | 3,980 | `📌已訂`；訂單編號〔見紙本〕，12/29 13:00場次；備案為 Tasman Glacier Explorers 冰河船（836起） |
+| Silver River Stargazing（蒂卡波湖銀河觀星體驗） | 約128 | 約514（HK$2,367.4） | `📌已訂`；Klook訂單編號〔見紙本〕，NZD為約略換算，實際以HKD刷卡金額為準 |
 | Willowbank Guided Native Tour（4 位成人） | 54 | 216 | `📌已訂`；已含門票，11:00-11:45場次，保證看到奇異鳥 |
-| Coronet Peak 飛行傘（SkyTrek，3人參加） | 約396 | 約1,187.60（3人） | `📌已訂`；訂單#16574545，HK$5,485.30換算（約0.2165匯率） |
+| Coronet Peak 飛行傘（SkyTrek，3人參加） | 約396 | 約1,187.60（3人） | `📌已訂`；訂單〔見紙本〕，HK$5,485.30換算（約0.2165匯率） |
 | NZeTA＋IVL（官方 App，4 人） | 117 | 468 | `📌已訂`；2026/12/5已申請並付款，參考編號見下方 |
-| 租車 SUV（Apex，Hyundai Santa Fe 或類似） | — | 約3,476（TWD61,932） | `📌已訂`；Booking.com訂單716847727（Apex確認碼4224601），含RentalCover Full Protection；以Trip.com報價匯率NZD1,000≈TWD17,816換算，實際以信用卡帳單為準 |
+| 租車 SUV（Apex，Hyundai Santa Fe 或類似） | — | 約3,476（TWD61,932） | `📌已訂`；Booking.com訂單〔見紙本〕（Apex確認碼〔見紙本〕），含RentalCover Full Protection；以Trip.com報價匯率NZD1,000≈TWD17,816換算，實際以信用卡帳單為準 |
 | **3.1 小計** | — | **約 13,286** | 不含燃油、停車、餐食；已依租車實際訂單金額調整 |
 
 ### 3.2 加入燃油、停車與全程餐食後
@@ -460,7 +460,7 @@
 
 | 項目 | 每人 (NZD) | 說明 |
 |---|---:|---|
-| Kawarau Bridge Bungy | 320／位參加者 | `📌已訂`；2人參加，合計NZ$640.00，AJ Hackett訂單號3790518（Booking ID 2552575），含照片/影片 |
+| Kawarau Bridge Bungy | 320／位參加者 | `📌已訂`；2人參加，合計NZ$640.00，AJ Hackett訂單號〔見紙本〕（Booking ID 〔見紙本〕），含照片/影片 |
 | Puzzling World 全套 Combo | 32.50 | 選擇性活動，不計入核心總額 |
 | Akaroa Nature Cruise 賞豚遊船 | 130／人（4人520） | 已改為自由參加，非必要行程；較穩妥選項，全程待在船上 |
 | Akaroa Swimming with Dolphins 海豚共游 | 250／人（4人1,000） | 已改為自由參加，非必要行程；需下水，與 Nature Cruise 二選一，不會同時參加 |
@@ -484,14 +484,14 @@
 - **靠左行駛**：圓環 (roundabout) 需讓右方來車先行。
 - **國際駕照**：台灣駕照正本 + 國際駕照 (IDP)，兩者缺一不可（✅ 已辦妥）。
 - **保險**：已透過 Booking.com 加購 RentalCover Full Protection（第三方全險，先付自負額再申請理賠）；Apex 合約自負額車損／竊盜各 NZ$5,000。
-- **租車公司**：Apex（Hyundai Santa Fe 或類似，Booking.com 訂單 716847727／Apex 確認碼 4224601），租車站在機場外 28 Ron Guthrie Road，取還車都要搭 Apex 接駁車；主要駕駛為爸爸，押金必須刷爸爸本人名下的實體信用卡。
+- **租車公司**：Apex（Hyundai Santa Fe 或類似，Booking.com 訂單 〔見紙本〕／Apex 確認碼 〔見紙本〕），租車站在機場外 28 Ron Guthrie Road，取還車都要搭 Apex 接駁車；主要駕駛為爸爸，押金必須刷爸爸本人名下的實體信用卡。
 - **4人輪替排班建議**：Day3（約6h）等中長途日，建議每 1.5-2 小時換手一次。
 - **租期 15 天**：12/19 14:30 取車 → 1/3 12:30 前還車；燃油「取還同油」，還車前記得加油。
 - 加油站在偏遠地區（Te Anau、Tekapo 等）較少，油量剩 1/2 就找機會加滿。
 
 ### 🛂 入境與行前文件（4 位皆為台灣護照旅客）
 - **NZeTA（紐西蘭電子旅行授權）**：4 位持台灣護照旅客均須先取得 NZeTA，使用官方手機 App 申請為 NZ$17／人，另加 IVL（國際旅客保育與旅遊稅）NZ$100／人，合計 NZ$117／人、4 人共 **NZ$468**。`📌已訂`
-  - 已於 2026/12/5 21:54 透過官方 App 提交並完成付款，4人參考編號：HAO HSU #E11841397、CHIH HSU #E11841398、LI SU #E11841399、WEN HSU #E11841400
+  - 已於 2026/12/5 21:54 透過官方 App 提交並完成付款，4人參考編號：HAO HSU 〔見紙本〕
   - 🔗 [官方說明頁 immigration.govt.nz](https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/)
   - 請至少預留 72 小時處理時間，建議越早申請越好。
 - **New Zealand Traveller Declaration（NZTD）**：抵達前須完成線上申報。
@@ -528,19 +528,19 @@
 
 | 活動 | 官方網站 |
 |---|---|
-| 峽灣「經典套餐」（螢火蟲洞＋米佛峽灣，訂單378570827/378570829）`📌已訂` | https://www.realnz.com/zh-cn/specials/combo-deals/ |
+| 峽灣「經典套餐」（螢火蟲洞＋米佛峽灣，訂單〔見紙本〕）`📌已訂` | https://www.realnz.com/zh-cn/specials/combo-deals/ |
 | 米佛峽灣巡航遊船（單獨購票用） | https://www.realnz.com/en/experiences/day-cruises/milford-sound-signature-cruise/ |
 | 蒂阿瑙螢火蟲洞（單獨購票用） | https://www.realnz.com/en/experiences/glowworm-caves/te-anau-glowworm-caves/ |
-| TSS Earnslaw＋Walter Peak 高地 BBQ 晚餐（訂單378570831）`📌已訂` | https://www.realnz.com/zh-cn/experiences/dining/walter-peak-bbq-dining/ |
+| TSS Earnslaw＋Walter Peak 高地 BBQ 晚餐（訂單〔見紙本〕）`📌已訂` | https://www.realnz.com/zh-cn/experiences/dining/walter-peak-bbq-dining/ |
 | 塔斯曼冰河直升機健行 (Alpine Guides - Heli-Hike) `📌已訂` | https://alpineguides.co.nz/tasman-glacier-heli-hike |
 | 塔斯曼冰河船 (The Hermitage - Glacier Explorers)　備案用 | https://www.hermitage.co.nz/experience/glacier-explorers/ |
-| Skyline 天際纜車＋Luge＋Christmas Dinner（訂單110591829）`📌已訂` | https://www.skyline.co.nz/queenstown/ |
-| 卡瓦勞大橋高空彈跳 (AJ Hackett - Kawarau Bungy Centre，訂單3790518) `📌已訂` | https://www.bungy.co.nz/queenstown/kawarau-bungy-centre/kawarau-bridge-bungy/ |
-| 奧瑪魯藍企鵝棲息地（訂單340875）`📌已訂` | https://www.penguins.co.nz/ |
+| Skyline 天際纜車＋Luge＋Christmas Dinner（訂單〔見紙本〕）`📌已訂` | https://www.skyline.co.nz/queenstown/ |
+| 卡瓦勞大橋高空彈跳 (AJ Hackett - Kawarau Bungy Centre，訂單〔見紙本〕) `📌已訂` | https://www.bungy.co.nz/queenstown/kawarau-bungy-centre/kawarau-bridge-bungy/ |
+| 奧瑪魯藍企鵝棲息地（訂單〔見紙本〕）`📌已訂` | https://www.penguins.co.nz/ |
 | 蒂卡波觀星團 (Silver River Stargazing，透過Klook訂購) `📌已訂` | https://www.klook.com |
 | Puzzling World Wanaka | https://www.puzzlingworld.co.nz/ |
 | Willowbank Wildlife Reserve（Guided Native Tour已訂） `📌已訂` | https://www.willowbank.co.nz/ |
-| Coronet Peak飛行傘（SkyTrek，訂單#16574545，3人參加）`📌已訂` | https://www.skytrek.co.nz/ |
+| Coronet Peak飛行傘（SkyTrek，訂單〔見紙本〕，3人參加）`📌已訂` | https://www.skytrek.co.nz/ |
 | Fishwife（Moeraki，取代已永久停業的 Fleur's Place）🌟必吃 | https://www.facebook.com/MoerakiFishWife/ |
 | Fergburger 🌟必吃 | https://www.fergburger.com/ |
 
@@ -729,41 +729,41 @@
 
 **V18 住宿訂購狀態更新**（2026-09-06）：
 - 🔴 **Day5-7 Queenstown 住宿已訂**：Awa Stunning Riverview Apartment（Arthurs Point），連住3晚，HKD$13,196.68（Airbnb，Divine Property Management，2026/11/15扣款）。
-- 🔴 **Day8-9 Wanaka 住宿已訂**：Archway Motels & Chalets（64 Hedditch Street），2晚共TWD48,660（Trip.com訂單編號1359047394878824）。
+- 🔴 **Day8-9 Wanaka 住宿已訂**：Archway Motels & Chalets（64 Hedditch Street），2晚共TWD48,660（Trip.com訂單編號〔見紙本〕）。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
 
 **V19 Te Anau 住宿已訂，Day3/4 晚餐配合調整為外食**（2026-09-06）：
-- 🔴 **Day3-4 Te Anau 住宿已訂**：The Village Inn Hotel Te Anau（田園假日酒店，24 Mokoroa Street），2晚共TWD14,898（Trip.com訂單編號1359047395021619）。
+- 🔴 **Day3-4 Te Anau 住宿已訂**：The Village Inn Hotel Te Anau（田園假日酒店，24 Mokoroa Street），2晚共TWD14,898（Trip.com訂單編號〔見紙本〕）。
 - 🟡 **Day3、Day4 晚餐配合改為外食**：訂的是一般飯店房型（無廚房），原規劃的「超市採買自煮」無法執行，已改為「Te Anau 市區餐廳（住宿無廚房，餐廳選項待現場決定）」；Day3 抵達後的超市採買行程保留，改為採買隔日野餐/零食用，不再是晚餐食材。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
 
 **V20 Day1 Christchurch、Day2 Oamaru 住宿已訂**（2026-09-06）：
-- 🔴 **Day1 Christchurch 住宿已訂**：Simply The Best CBD 3 Mins Plus Garage（212 Hereford Street Unit 2），兩臥室公寓，1晚NZD402.09（Booking.com訂單編號6342378756），含免費私人車庫車位。
-- 🔴 **Day2 Oamaru 住宿已訂**：Tyne above Town（Airbnb，房東Jodie，訂單編號B22963430），1晚HKD$1,823.88。
+- 🔴 **Day1 Christchurch 住宿已訂**：Simply The Best CBD 3 Mins Plus Garage（212 Hereford Street Unit 2），兩臥室公寓，1晚NZD402.09（Booking.com訂單編號〔見紙本〕），含免費私人車庫車位。
+- 🔴 **Day2 Oamaru 住宿已訂**：Tyne above Town（Airbnb，房東Jodie，訂單編號〔見紙本〕），1晚HKD$1,823.88。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
 
 **V21 Day13-15 Christchurch 跨年住宿已訂，補上遺漏的訂單編號**（2026-09-07）：
-- 🔴 **Day13-15 Christchurch 跨年住宿已訂**：Gateway to Hagley Park - 2 Bed w/Carpark（70 Brockworth Place unit 5, Riccarton），連住3晚，HK$6,412.18（約NZD1,356.04，Booking.com訂單編號5345513694）；地點在Riccarton安靜住宅區，步行約5分鐘到Hagley Park，可避開CBD跨年人潮同時看得到跨年煙火。
-- 🟡 補上先前遺漏的訂單編號：Awa Stunning Riverview Apartment（Queenstown，Airbnb確認碼HMHYH9EF3C）、Haka House Hostel Aoraki Mt Cook（訂單編號1359046509949011）。
+- 🔴 **Day13-15 Christchurch 跨年住宿已訂**：Gateway to Hagley Park - 2 Bed w/Carpark（70 Brockworth Place unit 5, Riccarton），連住3晚，HK$6,412.18（約NZD1,356.04，Booking.com訂單編號〔見紙本〕）；地點在Riccarton安靜住宅區，步行約5分鐘到Hagley Park，可避開CBD跨年人潮同時看得到跨年煙火。
+- 🟡 補上先前遺漏的訂單編號：Awa Stunning Riverview Apartment（Queenstown，Airbnb確認碼〔見紙本〕）、Haka House Hostel Aoraki Mt Cook（訂單編號〔見紙本〕）。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
 
 **V22 Day11 塔斯曼冰河直升機健行已訂，時段改為下午**（2026-09-07）：
-- 🔴 **Day11 直升機健行已訂**：Tasman Glacier Heli-Hike（Alpine Guides），4人合計NZ$3,980（NZ$995/人，訂單編號RQQCT97）。
+- 🔴 **Day11 直升機健行已訂**：Tasman Glacier Heli-Hike（Alpine Guides），4人合計NZ$3,980（NZ$995/人，訂單編號〔見紙本〕）。
 - 🟡 **時段由原訂09:00改為13:00**：因12/29上午場次已無4人共同的名額，選擇下午1點場次（14:00前的其他時段皆售罄或名額不足）。Day11白天行程配合調整：上午改為Mt Cook Village自由活動、午餐提前至11:30-12:30、直升機健行約13:00-16:00結束後再出發前往蒂卡波湖（原路線、餐廳、備案安排不變，僅時間軸整體後移）。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
 
 **V23 蒂卡波觀星團已訂（改為Day12晚上，換為Silver River Stargazing）**（2026-09-07）：
-- 🔴 **觀星團已訂**：原規劃的Dark Sky Project（Summit Experience）因故未訂成，改訂**Silver River Stargazing Experience**（透過Klook訂購「蒂卡波湖銀河觀星體驗」），4人合計HK$2,367.4，Klook訂單編號**ZPU276679**，日期**12/30（Day12）22:45**。
+- 🔴 **觀星團已訂**：原規劃的Dark Sky Project（Summit Experience）因故未訂成，改訂**Silver River Stargazing Experience**（透過Klook訂購「蒂卡波湖銀河觀星體驗」），4人合計HK$2,367.4，Klook訂單編號〔見紙本〕，日期**12/30（Day12）22:45**。
 - 🟡 **場次由Day11改為Day12**：原本Day11、Day12皆保留觀星團的彈性（主場/備用），現已確定實際場次落在Day12晚上；Day11晚上不再排觀星行程。
 - 🟡 **業者與集合地點不同**：Silver River為私人農場觀星地點（**12 Rapuwai Lane, Lake Tekapo**），與Dark Sky Project的1 Motuariki Lane不同，內容為14吋望遠鏡觀測＋肉眼觀星導覽（非Mt John山頂），小團體上限10人，附贈保暖外套與個人合照。
 - 🟡 **⚠️ Day12晚上（觀星至凌晨）緊接Day13跨年夜（開車+熬夜看煙火）**，兩晚睡眠都會被壓縮，建議Day12白天盡量不排額外行程、多休息，並考慮放棄Day14的元旦日出選配活動以確保有完整恢復時間。
@@ -780,7 +780,7 @@
 ---
 
 **V25 Day11-12住宿已訂（Fairlie），並補齊全程各已訂住宿的地圖精確定位**（2026-09-09）：
-- 🔴 **Day11-12住宿已訂**：**Modern Comfort | Fairlie, Mackenzie Country**（Erica出租，Airbnb），地址**28 Denmark Street, Fairlie 7925**，2晚（12/29-31），4人合計**HK$2,439.84**（約NZD529／約NT$9,857），Airbnb確認碼**HMDRM992C8**。
+- 🔴 **Day11-12住宿已訂**：**Modern Comfort | Fairlie, Mackenzie Country**（Erica出租，Airbnb），地址**28 Denmark Street, Fairlie 7925**，2晚（12/29-31），4人合計**HK$2,439.84**（約NZD529／約NT$9,857），Airbnb確認碼〔見紙本〕。
 - 🟡 **住宿地點在Fairlie、不在Tekapo，路線已相應調整**：Day11晚上新增Tekapo→Fairlie車程（約40分鐘）；Day12改為早上先從Fairlie開去Tekapo、觀星結束後深夜再開回Fairlie（來回共約1h20m，已加註深夜駕駛提醒）；**Day13因此省去原規劃的Tekapo→Fairlie車程**，可以睡晚一點、行程更寬鬆，對接續的跨年夜有幫助。
 - 🟢 **全程已訂住宿補上精確地址與地圖座標**：先前`nz_map_points.csv`與地圖中的住宿點多為城鎮層級的Booking.com搜尋連結佔位符，尚未替換為實際入住地點；本次已依itinerary.md中記錄的地址逐一以Nominatim查證座標，更新：Simply The Best CBD（212 Hereford Street, Christchurch）、Tyne above Town（75 Tyne Street, Oamaru，地址經網路查證）、The Village Inn Hotel Te Anau（24 Mokoroa Street）、Archway Motels & Chalets（64 Hedditch Street, Wanaka）、Gateway to Hagley Park（70 Brockworth Place, Riccarton）。
 - 🟡 **Awa Stunning Riverview Apartment（Queenstown）僅查到大概位置**：僅知在Arthurs Point，未查到確切門牌號，暫用Arthurs Point地區中心點，已於CSV備註中標明為近似值。Haka House Hostel（Mt Cook）已於V27更新為確切門牌座標，見下方。
@@ -796,7 +796,7 @@
 ---
 
 **V28 Day2奧瑪魯藍企鵝已訂**（2026-09-12）：
-- 🔴 **藍企鵝棲息地已訂**：Premium Entry場次，**12/20 20:45開始**，4人合計**NZ$280.00**（NZ$70/人，較公開牌價Premium NZ$63/人略高），Oamaru Penguins訂單編號**340875**（交易編號531270，MasterCard 0751扣款）。
+- 🔴 **藍企鵝棲息地已訂**：Premium Entry場次，**12/20 20:45開始**，4人合計**NZ$280.00**（NZ$70/人，較公開牌價Premium NZ$63/人略高），Oamaru Penguins訂單編號〔見紙本〕（交易編號〔見紙本〕，MasterCard 0751扣款）。
 - 🟡 **建議報到時段由「開始前15分鐘」更新為「開始前30–60分鐘」**：依訂單確認信說明，此時段可先參觀場館內的Discovery Centre，故建議19:45–20:15間抵達。
 - 🟡 **新增HPAI（禽流感）防疫注意事項**：入園前需使用現場洗腳消毒站，為官方新增的防疫規定。
 - 🟢 **3.1小計因藍企鵝價格由估計值轉為實際值而調整**：約9,287–9,587 → **約9,379–9,679**；累計總額（3.1+3.2）：約12,987–15,137 → **約13,079–15,229**。
@@ -805,7 +805,7 @@
 ---
 
 **V29 Day7 Skyline Gondola+Luge+Christmas Dinner已訂，Day7行程大幅調整**（2026-09-12）：
-- 🔴 **Skyline套票已訂**：Gondola + Christmas Dinner套票，晚餐時段**21:30–23:00**，4人合計**NZ$1,036.00**（NZ$259/人），Skyline訂單編號**110591829**。
+- 🔴 **Skyline套票已訂**：Gondola + Christmas Dinner套票，晚餐時段**21:30–23:00**，4人合計**NZ$1,036.00**（NZ$259/人），Skyline訂單編號〔見紙本〕。
 - 🟡 **Day7原本的「上午Skyline+Luge、晚餐另外處理」行程結構已大幅調整為「白天自由活動、傍晚集中前往Skyline」**：此套票已包含3趟Luge與聖誕自助晚餐（Stratosfare餐廳），原本規劃的上午纜車行程與晚餐（超市自煮／飯店Buffet）皆已被此單一套票取代，故Day7上午、下午改為單純自由活動時段。
 - 🔴 **重要限制：聖誕節當天所有Luge須在21:00前完成**，與21:30的晚餐時段有落差，故不能只依官方標準建議「訂位前45分鐘（20:45）抵達」，已建議提早至**19:00–19:30抵達**，先完成3趟Luge，再進場用餐。
 - 🟡 **其他訂單條款已補進行程**：聖誕節當天禁止零售酒類（僅能於用餐時段在餐桌點購）；12/18後取消或改期、或當日no-show皆收取100%費用。
@@ -815,7 +815,7 @@
 ---
 
 **V30 Day8 Kawarau Bridge Bungy已訂（2人參加），Day8下午時間軸重新調整**（2026-09-12）：
-- 🔴 **Kawarau Bridge Bungy已訂**：2人（成人）參加，合計**NZ$640.00**（NZ$320/人，含照片/影片），**15:15報到、15:30跳躍**，AJ Hackett訂單號**3790518**（Booking ID **2552575**）。
+- 🔴 **Kawarau Bridge Bungy已訂**：2人（成人）參加，合計**NZ$640.00**（NZ$320/人，含照片/影片），**15:15報到、15:30跳躍**，AJ Hackett訂單號〔見紙本〕（Booking ID 〔見紙本〕）。
 - 🟡 **Day8下午行程大幅調整**：原本規劃中午12:00左右抵達蹦極中心，因訂位時段確認為15:15報到，故Arrowtown改為悠閒停留、延後出發；蹦極結束後（約16:30-17:00）才前往Cromwell（簡短停留）、再到Wanaka（約18:45抵達），晚餐時間隨之延後至19:00-19:30後。
 - 🔴 **重要提醒：每位參加者需在抵達前完成官方線上Online Waiver（免責同意書）**，訂單確認信內有專屬連結，未完成可能延誤跳躍時間。
 - 🟡 **取消政策**：訂位前48小時內可免費更改，48小時內取消或改期不可退款。
@@ -831,11 +831,11 @@
 
 ---
 
-**V26 Day3螢火蟲洞、Day4 Milford峽灣、Day6 TSS Earnslaw三項已訂（合併於RealNZ訂單#GGMTBB）**（2026-09-10）：
+**V26 Day3螢火蟲洞、Day4 Milford峽灣、Day6 TSS Earnslaw三項已訂（合併於RealNZ訂單〔見紙本〕）**（2026-09-10）：
 - 🔴 **三項活動皆已付款確認**，4人合計NZ$2,128.80（MasterCard 0751扣款，2026/9/10）：
-  - 蒂阿瑙螢火蟲洞遊船體驗：12/21 19:00-21:15（非原規劃的19:30），NZ$616.00，訂單**378570827**
-  - 米爾福德峽灣特色遊船：12/22 **13:00-15:00**（非原規劃的12:00-14:00），NZ$636.80（已含Fiordland Highlights套票20%折扣），訂單**378570829**
-  - TSS Earnslaw＋Walter Peak BBQ：12/24 **17:00-21:00**，NZ$876.00，訂單**378570831**
+  - 蒂阿瑙螢火蟲洞遊船體驗：12/21 19:00-21:15（非原規劃的19:30），NZ$616.00，訂單〔見紙本〕
+  - 米爾福德峽灣特色遊船：12/22 **13:00-15:00**（非原規劃的12:00-14:00），NZ$636.80（已含Fiordland Highlights套票20%折扣），訂單〔見紙本〕
+  - TSS Earnslaw＋Walter Peak BBQ：12/24 **17:00-21:00**，NZ$876.00，訂單〔見紙本〕
 - 🟡 **實際時段與原規劃有落差，已同步調整當日行程**：Day4因遊船時間從12:00延後到13:00，Te Anau出發時間由07:30調整為09:00（可多睡約1.5小時）；Day6新增從Arthurs Point住處出發前往Steamer Wharf的建議時間（16:10）與找車位緩衝提醒。
 - 🟡 **飲食備註已於TSS Earnslaw訂單登記**：4人中1人不吃牛肉（無過敏）。
 - 🟢 **3.1小計因三項確認價格由估計值轉為實際值而調整**：約9,054–9,554 → **約9,287–9,587**；累計總額（3.1+3.2）：約12,754–15,104 → **約12,987–15,137**。
@@ -868,13 +868,13 @@
 
 ---
 
-**V35 Willowbank訂單編號補齊（1115806）；Day5新增Coronet Peak飛行傘（SkyTrek，已訂）**（2026-09-12）：
-- 🟢 **Willowbank Guided Native Tour訂單編號補齊**：訂單編號**1115806**（B# 51642），其餘資訊不變（1/1 11:00-11:45場次，4人NZ$216.00）。
-- 🔴 **Day5新增Coronet Peak飛行傘（SkyTrek）**：**14:30報到，15:00-16:30飛行**，訂單編號**#16574545**，報到處45 Camp Street, Queenstown（Skytrek Desk，Ziptrek Shop一樓內）。
+**V35 Willowbank訂單編號補齊（〔見紙本〕）；Day5新增Coronet Peak飛行傘（SkyTrek，已訂）**（2026-09-12）：
+- 🟢 **Willowbank Guided Native Tour訂單編號補齊**：訂單編號〔見紙本〕（B# 〔見紙本〕），其餘資訊不變（1/1 11:00-11:45場次，4人NZ$216.00）。
+- 🔴 **Day5新增Coronet Peak飛行傘（SkyTrek）**：**14:30報到，15:00-16:30飛行**，訂單編號〔見紙本〕，報到處45 Camp Street, Queenstown（Skytrek Desk，Ziptrek Shop一樓內）。
 - 🔴🔴 **重要待確認事項：訂單確認信明確顯示「3 × Tandem Paraglide」，不是4人**——已於Day5行程內文與預算表明確標註警示，需向使用者確認這是否為刻意安排（1人不參加飛行傘），或訂購時漏掉1人；若需補訂第4人，建議盡快聯絡SkyTrek確認同時段是否還有名額。
 - 🟡 **實際金額待確認**：訂單確認信未列出價格，暫依查詢時Klook頁面單價（約NZD353/人）估算3人合計約NZD1,059，已於3.1小計中列為估計值，待使用者提供信用卡實際扣款金額後更新為準確數字。
 - 🟢 **補上SkyTrek官方條款重點**：取消政策（48小時前免費、48-24小時50%、24小時內全額）、體重上限120kg/人（12月適用6月-3月標準）、信用卡刷卡加收2%手續費、天候需自行於官網確認營運狀態。
-- 🔒 **安全提醒**：Willowbank訂單信與SkyTrek訂單/條款PDF皆已存放於本機`訂單確認信/`資料夾（分別命名為「皇后鎮滑翔傘Skytrek訂單16574545.pdf」、「皇后鎮滑翔傘Skytrek條款與取消政策.pdf」），不會推送到公開網站。
+- 🔒 **安全提醒**：Willowbank訂單信與SkyTrek訂單/條款PDF皆已存放於本機`訂單確認信/`資料夾（分別命名為「皇后鎮滑翔傘Skytrek訂單〔見紙本〕.pdf」、「皇后鎮滑翔傘Skytrek條款與取消政策.pdf」），不會推送到公開網站。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
@@ -888,7 +888,7 @@
 ---
 
 **V37 租車已訂（GO Rentals，Toyota Highlander Hybrid），取代原本RAV4/Highlander評估與NZ$1,500–1,800估計值**（2026-12-05）：
-- 🔴 **租車狀態由 `📌待訂` 改為 `📌已訂`**：透過 cars.booking.com 預訂 GO Rentals，車型 **Toyota Highlander（Hybrid混合動力）或同等級**，自排、4門、5人座，訂單編號 **777593016**，基督城機場 Off Airport 取車（需搭接駁車，非航廈內直接取車）。
+- 🔴 **租車狀態由 `📌待訂` 改為 `📌已訂`**：透過 cars.booking.com 預訂 GO Rentals，車型 **Toyota Highlander（Hybrid混合動力）或同等級**，自排、4門、5人座，訂單編號 〔見紙本〕，基督城機場 Off Airport 取車（需搭接駁車，非航廈內直接取車）。
 - 🔴 **原本推薦的 Apex Car Rentals／Ezi Car Rental 僅為比價參考，最終未採用**，Day1、租車須知段落皆已改為實際訂單資訊。
 - 🟢 **實際扣款金額補上**：立即付款約**HK$16,038.56**＋取車時追加駕駛人費用**NZD15**（約HK$68.44），總計約**HK$16,107**（約**NZD3,822**，匯率約0.2373，實際以信用卡帳單為準），已取代原本NZ$1,500–1,800的估計值。
 - 🟢 **3.1小計因租車金額由估計值轉為實際值而調整**：約11,311–11,611 → **約13,632**；累計總額（3.1+3.2）：約15,011–17,161 → **約17,332–19,182**。
@@ -897,7 +897,7 @@
 ---
 
 **V38 Day1 基督城住宿異動：Simply The Best CBD 因房東無空房已取消，改訂 Luxury 2 Bedroom CBD Apartment**（2026-12-05）：
-- 🔴 **Day1住宿更換**：原訂「Simply The Best CBD 3 Mins Plus Garage」（212 Hereford Street Unit 2，訂單6342378756）因房東表示無空房已取消，改訂**「Luxury 2 Bedroom CBD Apartment with Free Parking」**（64 Kilmore Street, Christchurch 8013），Booking.com確認碼**6855909780**，PIN碼**9569**。
+- 🔴 **Day1住宿更換**：原訂「Simply The Best CBD 3 Mins Plus Garage」（212 Hereford Street Unit 2，訂單〔見紙本〕）因房東表示無空房已取消，改訂**「Luxury 2 Bedroom CBD Apartment with Free Parking」**（64 Kilmore Street, Christchurch 8013），Booking.com確認碼〔見紙本〕，PIN碼〔見紙本〕。
 - 🟢 **新地址座標已以Nominatim查證**：-43.5269317, 172.6327850（建築物名稱「The Spire」），已更新至`nz_map_points.csv`與`index.html`的`tripMapPoints`。
 - 🟡 **價格由NZD402.09調整為NZD506**（已排程2026/11/17自信用卡末四碼6641扣款NZD505.74），**此訂單不可退款**（取消/更改/未如期入住需付全額），與原訂單的「12/13前可免費取消」條件不同，請留意。
 - 其餘路線、日期、其餘住宿城市、餐廳與已確認預訂皆維持不變。
@@ -906,13 +906,13 @@
 
 **V39 NZeTA＋IVL已申請並完成付款**（2026-12-05）：
 - 🔴 **NZeTA狀態改為 `📌已訂`**：4人已於2026/12/5 21:54透過官方App提交並付款，總額NZD468。
-- 🟢 **參考編號**：HAO HSU #E11841397／CHIH HSU #E11841398／LI SU #E11841399／WEN HSU #E11841400。
+- 🟢 **參考編號**：HAO HSU 〔見紙本〕。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
 
 **V40 補上 Haka House Hostel（Mt Cook）實際金額，來自Gmail確認信查證**（2026-12-06）：
-- 🟢 **房型與金額確認**：Bed in 4 Bed Dorm（4人共用1間4人房），每床NZD147.90，4人合計**NZD591.60**，不可退款（Non-Refundable OTA）。原先登記之訂單編號1359046509949011實際僅涵蓋媽媽（SU LI FANG）1張床位，其餘3人（爸爸／哥哥／妹妹）另有訂單編號1359046509949014（確認號79141/79142/79143），兩筆訂單合計共4床，剛好住滿Day10。
+- 🟢 **房型與金額確認**：Bed in 4 Bed Dorm（4人共用1間4人房），每床NZD147.90，4人合計**NZD591.60**，不可退款（Non-Refundable OTA）。原先登記之訂單編號〔見紙本〕實際僅涵蓋媽媽（SU LI FANG）1張床位，其餘3人（爸爸／哥哥／妹妹）另有訂單編號〔見紙本〕（確認號〔見紙本〕），兩筆訂單合計共4床，剛好住滿Day10。
 - 其餘路線、日期、住宿城市、餐廳與已確認預訂皆維持不變。
 
 ---
@@ -942,7 +942,7 @@
 ---
 
 **V43 租車定案（Apex Santa Fe）、皇后鎮 Airbnb 確切地址、Day3 新增兩個順路點**（2026-12-14）：
-- 🔴 **租車改為 Apex｜Hyundai Santa Fe 或類似（大型SUV）**：Booking.com 訂單 **716847727**／Apex 確認碼 **4224601**，主要駕駛 Wen pin Hsu；12/19 14:30 取車 → 1/3 12:30 還車（15天）；Gmail 確認信顯示已付 **TWD61,932**（租金54,505＋RentalCover Full Protection 7,427）。原 GO Rentals（777593016）與 Trip.com EZU Highlander 訂單已由旅客取消。
+- 🔴 **租車改為 Apex｜Hyundai Santa Fe 或類似（大型SUV）**：Booking.com 訂單 〔見紙本〕／Apex 確認碼 〔見紙本〕，主要駕駛 Wen pin Hsu；12/19 14:30 取車 → 1/3 12:30 還車（15天）；Gmail 確認信顯示已付 **TWD61,932**（租金54,505＋RentalCover Full Protection 7,427）。原 GO Rentals（〔見紙本〕）與 Trip.com EZU Highlander 訂單已由旅客取消。
 - 🔴 **取還車地點**：Apex 租車站在機場外 **28 Ron Guthrie Road, Christchurch 8053**（OpenStreetMap 拼作 Ron Guthrey Road，座標 -43.4985637, 172.5432637 與 OSM 上的 Apex 據點一致）；領行李後撥 0800 400 121 叫接駁車，航廈 1 或 2 號門出、Air New Zealand 標誌下方右側上車。地圖新增 Day1 取車點，Day16 還車點與導航終點改為 Apex 租車站。
 - 🟡 **取車單重點**：押金 NZ$200；自負額車損／竊盜各 NZ$5,000；取還同油；須出示回程機票、每位駕駛駕照＋國際駕照、主要駕駛本人名下實體晶片信用卡（需 PIN）；取車單行李標示「2大1小」為車款類別通用標示，已提醒現場確認行李廂。
 - 🟢 **預算重算**：租車由約 NZD3,822 改為約 **NZD3,476**（TWD61,932，以 Trip.com 報價匯率 NZD1,000≈TWD17,816 換算）；3.1 小計 13,632 → **13,286**；累計 17,332–19,182 → **16,986–18,836**（手冊合計 17,970–19,820 → 17,624–19,474）。
@@ -955,9 +955,9 @@
 
 **V44 依 Gmail 確認信補齊入住／報到細節**（2026-12-14）：
 - 🟢 依各業者確認信補上（**未更動任何既有訂單編號**；旅客手動更新過的編號以既有資料為準，因部分新版確認信未轉寄到此信箱）：
-  - Day1 國泰訂位代號 DALR3W（妹妹的行前通知信）；Day1 Kilmore 公寓入住 15:00–24:00、退房 10:00、住宿電話。
+  - Day1 國泰訂位代號 〔見紙本〕（妹妹的行前通知信）；Day1 Kilmore 公寓入住 15:00–24:00、退房 10:00、住宿電話。
   - Day2 Tyne above Town 入住 16:00 後、退房 10:00 前。
-  - Day3–4 Village Inn 入住 15:00–21:00、退房 09:00–10:00、電話、酒店確認號 EXP-2552324010、房型 2 張大床、早餐另付 NZ$33/人。
+  - Day3–4 Village Inn 入住 15:00–21:00、退房 09:00–10:00、電話、酒店確認號 〔見紙本〕、房型 2 張大床、早餐另付 NZ$33/人。
   - Day5 SkyTrek 線上報到與停車建議；Awa 入住 15:00 後、退房 10:00 前、房東電話。
   - Day8 Archway 入住 14:00 後、退房 08:30–10:00、21:00 後抵達需提前 2 天通知、辦入住者須滿 21 歲。
   - Day11 Heli Hike：確認信顯示 **尚未付款（Balance NZ$3,980），當天刷卡**。
@@ -979,3 +979,11 @@
 - 🟡 **新增假日提醒**：12/26 Boxing Day 落在週六，**12/28（一）為補假**，部分店家公休或加收約 15% 附加費（另 12/25、12/26、1/1、1/2 亦為假日）。
 - 🗺️ 地圖新增 19 個點（座標皆以 OpenStreetMap Nominatim 查證），同步更新 `nz_map_points.csv`、`index.html`（day cards、餐點標籤、`tripMapPoints`）、`紐西蘭南島行程表.md` 與離線 KML；另產出列印版「紐西蘭全程行程表.pdf」。
 - 其餘路線、日期、住宿與已確認預訂皆維持不變；未更動任何既有訂單編號。
+
+---
+
+**V46 公開檔案移除訂單編號與 PIN 碼**（2026-12-14）：
+- 🔒 本 repo 透過 GitHub Pages 公開，依旅客要求將 `index.html`、`itinerary.md`、`nz_map_points.csv`、`紐西蘭南島行程表.md`、`預訂總表.md` 中所有訂單編號、確認碼、憑證號、NZeTA 參考編號與 PIN 碼改為「〔見紙本〕」；網站「預訂」頁的確認編號欄位預設值清空（訪客仍可自行輸入，只存在自己的瀏覽器）。
+- 📄 完整編號只保留在本機列印版「紐西蘭預訂總整理」（未納入 git），並已補上 NZeTA 4 人參考編號與 Oamaru 住宿新舊編號對照。
+- ⚠️ 舊版 commit 歷史仍含這些編號，如需徹底清除須改寫 git 歷史（force push），待旅客決定。
+- 其餘路線、日期、住宿、餐廳與預訂狀態皆維持不變。
