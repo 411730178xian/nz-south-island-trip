@@ -23,20 +23,20 @@
 | Day | 日期 (週) | 區域 | 當日重點 | 午餐 | 晚餐 | 住宿地 |
 |---|---|---|---|---|---|---|
 | 1 | 12/19（六）| 基督城 | 抵達、取車、超市採買 | 機上/轉機 | 基督城市區餐廳 🌟 | Christchurch |
-| 2 | 12/20（日）| 東海岸 | 摩洛奇龍珠石、奧瑪魯藍企鵝（途經Timaru短停） | Fishwife 🌟 | 奧瑪魯市區小酒館或餐廳 | Oamaru |
-| 3 | 12/21（一）| 南下大移動 | Dunedin、Mataura Falls 沿途打卡 | Gore 小鎮咖啡館 | Te Anau 市區餐廳（住宿無廚房） | Te Anau |
-| 4 | 12/22（二）| 米佛峽灣 | Mirror Lakes、Eglinton Valley、Homer Tunnel、峽灣巡航 | 自備野餐/峽灣咖啡館 | Te Anau 市區餐廳（住宿無廚房） | Te Anau |
-| 5 | 12/23（三）| 蒂阿瑙→皇后鎮 | Devil's Staircase 觀景點，Coronet Peak飛行傘15:00（已訂），皇后鎮連住第 1 晚 | 途中簡餐 | 🌟Fergburger | Queenstown |
+| 2 | 12/20（日）| 東海岸 | 摩洛奇龍珠石、奧瑪魯藍企鵝（途經Timaru短停） | Fishwife 🌟 | ⭐The Last Post | Oamaru |
+| 3 | 12/21（一）| 南下大移動 | Dunedin、Gore 沿途打卡 | ⭐Table Talk Cafe | ⭐The Ranch Bar & Grill（18:30前吃完） | Te Anau |
+| 4 | 12/22（二）| 米佛峽灣 | Mirror Lakes、Eglinton Valley、Homer Tunnel、峽灣巡航 | 自備野餐/峽灣咖啡館 | ⭐Bailiez Café & Bar | Te Anau |
+| 5 | 12/23（三）| 蒂阿瑙→皇后鎮 | Devil's Staircase 觀景點，Coronet Peak飛行傘15:00（已訂），皇后鎮連住第 1 晚 | ⭐Bespoke Kitchen | 🌟Fergburger | Queenstown |
 | 6 | 12/24（四）🎄| 皇后鎮 | TSS Earnslaw＋Walter Peak 高地 BBQ 晚餐，第 2 晚 | 👍The Public Kitchen & Bar | Walter Peak 高地 BBQ 晚餐（已含票價） | Queenstown |
 | 7 | 12/25（五）🎄| 皇后鎮 | 自由活動，第 3 晚（Bungy 因聖誕節公休已改至 Day8） | 湖濱咖啡館／👍Erik's Fish and Chips | Skyline Gondola+Luge+Christmas Dinner（已訂） | Queenstown |
-| 8 | 12/26（六）| 箭鎮→克倫威爾→瓦納卡 | 淘金小鎮、Kawarau Bridge Bungy 15:30（已訂）、水果小鎮 | 箭鎮 Bakery 👍 | 瓦納卡湖畔餐廳（較晚） | Wanaka |
-| 9 | 12/27（日）| 瓦納卡 | 悠閒日、孤樹 | 瓦納卡湖濱咖啡館 | Kai Whakapai 👍 | Wanaka |
+| 8 | 12/26（六）| 箭鎮→克倫威爾→瓦納卡 | 淘金小鎮、Kawarau Bridge Bungy 15:30（已訂）、水果小鎮 | 箭鎮 Bakery 👍 | ⭐Francesca's Italian Kitchen（訂位） | Wanaka |
+| 9 | 12/27（日）| 瓦納卡 | 悠閒日、孤樹 | ⭐Big Fig | Kai Whakapai 👍 | Wanaka |
 | 10 | 12/28（一）| 瓦納卡→庫克山 | Lindis Pass 觀景台、胡克谷健行 | High Country Salmon 🌟 | 🛒 超市採買自煮 | Haka House Hostel Aoraki Mt Cook |
 | 11 | 12/29（二）| 庫克山→蒂卡波湖 | 塔斯曼冰河直升機健行（備案：冰河船） | Hermitage Hotel Alpine Restaurant | 🛒 超市採買自煮 | Fairlie |
 | 12 | 12/30（三）| 蒂卡波湖 | 悠閒緩衝日：Mt John 觀景公路、22:45 Silver River觀星團（已訂） | 湖畔咖啡館／Astro Café | Kohan Restaurant 👍／超市自煮 | Fairlie |
-| 13 | 12/31（四）🎉| Fairlie→基督城 | 沿途 Geraldine，North Hagley Park跨年煙火（官方活動） | Fairlie Bakehouse 🌟 | 基督城跨年晚餐（先訂位） | Christchurch |
+| 13 | 12/31（四）🎉| Fairlie→基督城 | 沿途 Geraldine，North Hagley Park跨年煙火（官方活動） | Fairlie Bakehouse 🌟 | ⭐Dux Dine（需訂位） | Christchurch |
 | 14 | 1/1（五）🎊| 基督城 | 元旦日出（選配）、Willowbank奇異鳥導覽11:00（已訂） | 🛒 自煮 | 🛒 自煮 | Christchurch |
-| 15 | 1/2（六）| 阿卡羅瓦 | Akaroa 一日遊：法式小鎮＋Hilltop＋The Giant's House（賞豚遊船改為自由參加） | Akaroa 港邊咖啡館 👍 | 基督城市區餐廳 | Christchurch |
+| 15 | 1/2（六）| 阿卡羅瓦 | Akaroa 一日遊：法式小鎮＋Hilltop＋The Giant's House（賞豚遊船改為自由參加） | ⭐Bully Hayes | ⭐Little High Eatery | Christchurch |
 | 16 | 1/3（日）| 基督城 | 收拾、10:45-11:00還車、11:20前抵機場 | 機場用餐/簡便食物 | 機上 | — |
 
 ---
@@ -46,18 +46,27 @@
 ### Day 1｜12/19（六）｜抵達基督城
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-43.5269317,172.6327850&waypoints=-43.533914,172.634001&travelmode=driving)
 - ✈️ **去程航班（國泰航空，經香港轉機）**
+  - 🎫 國泰訂位代號 **DALR3W**（2026/12/11 國泰行前通知信，收件人為妹妹；若家人是分開訂票，請各自確認自己的代號）
   - 12/18（五）13:20 台北桃園機場 T1 起飛 → CX495 → 15:25 抵達香港 T1（飛行 2h05m）
   - 香港轉機 5h15m（免提領行李、免重新託運）
   - 12/18（五）20:40 香港起飛 → CX119 → **12/19（六）12:50 抵達基督城**（飛行 11h10m，經濟艙約 HK$7,719/人）
-- 13:30 前後 領行李 → 機場租車櫃檯取車　`📌已訂`
-  - 🚗 **GO Rentals｜Toyota Highlander（Hybrid混合動力）或同等級**：透過 cars.booking.com 預訂，訂單編號 **777593016**；自排、4門、5人座
-  - 基督城機場取車（Off Airport - Shuttle Service，需搭乘接駁車前往租車櫃檯，非航廈內直接取車）
-  - 已含 Zero Excess 全險，立即付款合計約 **HK$16,038.56**；另於取車時加收追加駕駛人費用 **NZD15**（約HK$68.44）；總計約HK$16,107（約NZD3,822，匯率約0.2373，實際以信用卡帳單為準）
-  - 💡 取車前建議再次確認：接駁車集合地點、授權駕駛登記所需證件（台灣駕照正本＋國際駕照IDP）
+- 13:30 前後 領行李 → 打電話叫 Apex 接駁車 → 到機場外租車站取車（預約取車時間 **14:30**）　`📌已訂`
+  - 🚗 **Apex｜Hyundai Santa Fe 或類似車型（大型 SUV）**：透過 cars.booking.com 預訂，Booking.com 訂單編號 **716847727**／Apex 確認碼 **4224601**；主要登記駕駛 **Wen pin Hsu（爸爸）**；自排、4門、5人座、無里程上限；租期 15 天（12/19 14:30 取車 → 1/3 12:30 還車）
+  - 📞 **取車流程**：領完行李後撥 Apex 免付費專線 **0800 400 121**（或 +64 3 667 4238），告知已準備好搭接駁車 → 穿過航廈、經過登機報到櫃檯，從 **1 號或 2 號門**出去 → 接駁車上車處在右側 **Air New Zealand 標誌下方**
+  - 📍 租車站：Apex, 28 Ron Guthrie Road, Christchurch 8053（地圖上拼作 Ron Guthrey Road）
+  - 💰 已付 **TWD 61,932**（車輛租金 TWD 54,505＋RentalCover Full Protection 全險 TWD 7,427），約 NZD 3,476（以 Trip.com 報價匯率 NZD1,000≈TWD17,816 換算，實際以信用卡帳單為準）
+  - 🛡️ Apex 合約自負額：車損 NZ$5,000、竊盜 NZ$5,000；取車時以信用卡預授權押金 **NZ$200**（還車無誤後退還）。RentalCover 是 Booking.com 販售的第三方保險，發生車損時通常要先依 Apex 合約付自負額，再向 RentalCover 申請理賠；櫃台推銷的降低自負額加購可自行評估
+  - ⛽ 燃油政策「取還同油」：還車前把油加回取車時的油量
+  - 🪪 **取車必備**：取車單（紙本或電子）、每位駕駛的台灣駕照正本＋國際駕照、護照、**爸爸本人名下的實體晶片信用卡**（Visa／Master／AmEx／銀聯，需開通國際交易、知道 PIN 碼；不收虛擬卡、預付卡、純網銀卡）、**回程機票**（機場取車點規定要出示顯示日期與時間的回程機票）
+  - 👥 其他人也要開車：取車時須在櫃台登記為額外駕駛，並出示本人駕照＋國際駕照（是否另收費以櫃台為準）
+  - 🧳 取車單寫「2 件大行李＋1 件小行李」是該車款類別的通用標示（預訂頁面曾標示 5 件）；你們有 4 個 26–28 吋行李箱，若分到的車行李廂明顯偏小，可當場詢問能否換車
+  - 💤 台紐時差 5 小時，中午抵達已有充分時間休息
+- 15:45–17:15 ⭐ **推薦**：**Christchurch Botanic Gardens 植物園**（Rolleston Avenue 正門，免費，夏季約 07:00–21:00；溫室 10:00–16:00）——離住處車程幾分鐘，平地散步舒緩長途飛行疲勞
 - 前往市區超市（Woolworths / New World）採買隔日早餐、車上零食、礦泉水
 - 🍽️ 晚餐：Christchurch 市區 🌟 **Riverside Market**（多元選擇適合家庭，必吃推薦）
 - 💤 台紐時差僅 5 小時，中午抵達已有充分時間休息，隔天可正常出發
 - 🏨 住宿：**Luxury 2 Bedroom CBD Apartment with Free Parking**（64 Kilmore Street, Christchurch 8013）　`📌已訂`
+  - ⏰ 入住 12/19 15:00–24:00／退房 12/20 10:00 前；住宿電話 +64 21 0251 8722（確認信資料）
   - 兩臥室公寓，1晚共NZD506（Booking.com確認碼6855909780，PIN碼9569），含免費停車；**不可退款**（取消/更改/未入住需付全額）；已排程2026/11/17自信用卡（末四碼6641）扣款NZD505.74
   - ⚠️ **原訂的 Simply The Best CBD 3 Mins Plus Garage 因房東表示無空房已取消改訂**，訂單編號6342378756已失效
 
@@ -78,7 +87,8 @@
   - 🚗 [Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Moeraki+Boulders&destination=Oamaru&travelmode=driving)
 - 下午：奧瑪魯維多利亞古蹟街區散步
 - 下午茶／起司品嚐：👍 **Whitestone Cheese Diner & Deli**（469 Thames Highway，起司品嚐＋輕食；官網營業時間週二至週日 8:00–17:00、週一 9:00–15:00 僅販售起司與咖啡，12/20 為週日；3 Torridge Street 為工廠，只有付費導覽，不是用餐地點）
-- 🍽️ 晚餐：奧瑪魯市區小酒館或餐廳
+- 15:00–16:00 ⭐ **推薦**：**Steampunk HQ**（維多利亞古蹟區北端，導航搜尋「Steampunk HQ」；約 10:00–16:00，成人約 NZ$15，各來源時間略有出入）——Oamaru 招牌主題館，逛完順路走古蹟街區
+- 🍽️ 晚餐（18:00–19:20）⭐ **推薦**：**The Last Post**（12 Thames Street，週日 11:30–22:00）——古蹟區多家餐廳週日公休（Cucina、Bangkok Recipe），此店週日有營業，距企鵝園約 1.5 km；備案 Star and Garter（Thames Street，週日約 9:00–20:30）
 - 藍企鵝棲息地觀賞：**Premium Entry，20:45 開始**　`📌已訂`
   - 4人合計**NZ$280.00**（NZ$70/人，較公開牌價Premium NZ$63/人略高，以實際扣款為準），訂單編號**340875**（交易編號531270）
   - 🎟️ [官方預訂 penguins.co.nz](https://www.penguins.co.nz/)
@@ -89,22 +99,25 @@
   - ⚠️ 全程禁止閃光燈、禁止手機手電筒、禁止觸摸企鵝
 - 🏨 住宿：**Tyne above Town**（Jodie出租，Airbnb）　`📌已訂`
   - 1晚，HKD$1,823.88（Airbnb訂單編號B22963430），房東Jodie（+64 27 330 0669）
+  - ⏰ 入住 16:00 後／退房 12/21 10:00 前（Airbnb 確認信）
 
 ### Day 3｜12/21（一）｜長途轉場前往蒂阿瑙（沿途打卡）
-- 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-45.4177,167.7119&waypoints=-45.848050,170.532620%7C-46.194052,168.865852&travelmode=driving)
+- 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-45.4177,167.7119&waypoints=-45.848050,170.532620%7C-46.098448,168.944781&travelmode=driving)
 - ⚠️ 本日為全程最長車程：純駕駛至少約 6 小時 15 分至 6 小時 30 分，另加休息、午餐與拍照時間，建議 08:00 前出發，中途多次休息換手駕駛
 - 08:00 出發，Oamaru → Dunedin（Baldwin Street 全球最陡街道打卡）
   - 🚗 約 1h20m｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Oamaru&destination=Baldwin+Street+Dunedin&travelmode=driving)
 - 09:30-10:00 Baldwin Street 短停拍照
 - 💡 **彈性選項：Dunedin Railway Station**（距 Baldwin Street 車程約 5–10 分鐘，同樣在市區）——全球公認最美的砂岩火車站建築之一，10–15 分鐘可拍完，依當天時間決定要不要繞過去，不強制排入
-- 10:00 Dunedin → Mataura Falls（Gore 附近瀑布景觀）
-  - 🚗 約 1h40m｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Baldwin+Street+Dunedin&destination=Mataura+Falls&travelmode=driving)
-- 🍽️ 午餐：Gore 小鎮咖啡館（Mataura Falls 附近）
+- 10:00 Dunedin → Gore（SH1，Dunedin 往 Te Anau 的主要道路本來就經過 Gore）
+  - 🚗 約 1h40m｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Baldwin+Street+Dunedin&destination=Gore+New+Zealand&travelmode=driving)
+- 🍽️ 午餐 ⭐ **推薦**：**Table Talk Cafe**（76 Main Street, Gore，約 08:00–17:00，03 208 7110）——Southland 旅遊局推薦的主街人氣咖啡館，飯後步行到 Trevor 雕像
+  - 📸 **順路：Trevor the Trout**（Gore 巨型褐鱒雕像，Medway Street）——高 9 公尺，1989 年設立、2026 年 2 月命名為 Trevor，Gore 號稱「世界褐鱒之都」；免費，午餐時順便拍照約 5 分鐘
 - 13:00 Gore → Te Anau（經 Lumsden）
-  - 🚗 約 2h｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Mataura+Falls&destination=Te+Anau&travelmode=driving)
+  - 🚗 約 2h｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Gore+New+Zealand&destination=Te+Anau&travelmode=driving)
 - 預計 16:00–16:30 抵達 Te Anau，安頓入住
 - 抵達後先至超市採買（Te Anau 為進入米佛峽灣前最後大型超市，採買隔日野餐/零食用，住宿無廚房不需採買晚餐食材）
-- 🍽️ 晚餐：Te Anau 市區餐廳（住宿為飯店房型無廚房，需外食，餐廳選項待現場決定）
+- 💡 **彈性選項：Te Anau 鳥類保護區（Punanga Manu o Te Anau）**——DOC 管理，白天開放、免費入場（現場有捐款箱），可近距離看紐西蘭特有、不會飛的 **takahē（南秧雞）**；在湖畔，距 DOC Fiordland 國家公園遊客中心車程約 2 分鐘／步行約 20 分鐘，有廁所；適合抵達後到 18:30 螢火蟲洞報到前的空檔。DOC 官網註明近期已調整部分物種與導覽方式
+- 🍽️ 晚餐（17:15–18:15，須在 18:30 螢火蟲洞報到前吃完）⭐ **推薦**：**The Ranch Bar & Grill**（111 Town Centre，Fiordland 官方旅遊網列每天 11:00 起營業）——週一有開（The Fat Duck 週一、二公休），位於鎮中心離報到處近
 - 19:00–21:15：Te Anau Glowworm Caves 螢火蟲洞船遊　`📌已訂`
   - 4人合計NZ$616.00（含Fiordland Highlights套票20%折扣），RealNZ訂單編號**378570827**
   - 📍 報到／集合處：RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau（現場免費停車）
@@ -113,6 +126,8 @@
   - ⚠️ 洞穴內禁止攝影錄像；進入需稍微彎腰並攀爬部分台階；有一段時間需保持安靜；無預訂午餐選項需自備；現場**不收現金**
 - 🏨 住宿：**The Village Inn Hotel Te Anau**（田園假日酒店，24 Mokoroa Street）　`📌已訂`
   - 高級雙床房，2晚共TWD14,898（Trip.com訂單編號1359047395021619），⚠️飯店房型無廚房，不可自煮
+  - ⏰ 入住 12/21 15:00–21:00（21:00 後才到需提前 1 天致電）／退房 12/23 09:00–10:00；電話 +64 27 344 0225；酒店確認號 EXP-2552324010
+  - 房型為 2 張大床；房價不含早餐（飯店自助早餐 07:30–09:00，成人 NZ$33/人，現場付費）
 
 ### Day 4｜12/22（二）｜米佛峽灣一日遊
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-45.414789,167.714799&waypoints=-45.056310,168.001580%7C-44.764187,167.981025%7C-44.668200,167.926978%7C-45.028400,168.010950&travelmode=driving)
@@ -133,7 +148,7 @@
 - 回程：依道路、天候、停靠與交通狀況彈性調整，回程順道停靠 **Mirror Lakes**（鏡湖，倒影經典拍照點）
   - 🚗 [Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Milford+Sound&destination=Mirror+Lakes+New+Zealand&travelmode=driving)
   - 🚗 Mirror Lakes → Te Anau｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Mirror+Lakes+New+Zealand&destination=Te+Anau&travelmode=driving)
-- 🍽️ 晚餐：Te Anau 市區餐廳（住宿為飯店房型無廚房，需外食，餐廳選項待現場決定）
+- 🍽️ 晚餐 ⭐ **推薦**：**Bailiez Café & Bar**（Te Anau Town Centre，導航搜尋「Bailiez Te Anau」；Fiordland 官方旅遊網列每天 07:00–21:30）——週二有營業；備案 **Redcliff**（12 Mokonui Street，建議訂位 03 249 7431，各來源營業日不一致需先確認）
 - 🏨 住宿：The Village Inn Hotel Te Anau（同 Day3）
 
 ### Day 5｜12/23（三）｜蒂阿瑙 → 皇后鎮（沿途打卡，連住第 1 晚）
@@ -144,7 +159,7 @@
 - Devil's Staircase → Queenstown
   - 🚗 [Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Devil%27s+Staircase+Lookout&destination=Queenstown&travelmode=driving)
 - 約 12:15-12:30 抵達 Queenstown
-- 🍽️ 午餐：途中小鎮簡餐（Mossburn 或抵達後於皇后鎮解決）
+- 🍽️ 午餐（12:30–13:45）⭐ **推薦**：**Bespoke Kitchen**（9 Isle Street，每天約 07:30–16:00/17:00）——紐西蘭媒體推薦的人氣早午餐店，步行約 5 分鐘到 SkyTrek 報到處（45 Camp St），下午不用移車
 - 下午：皇后鎮鎮中心、瓦卡蒂普湖濱散步，安頓入住（接下來連住 3 晚，不需再搬行李）
 - **14:30 報到，15:00–16:30：Coronet Peak 雙人飛行傘（SkyTrek）**　`📌已訂`
   - 🟡 **3人參加，1人不參加**（家人確認為刻意安排，非漏訂）
@@ -153,6 +168,8 @@
   - ⏰ **報到需在預約時間前30分鐘**（14:30），遲到可能被視為未到場、不予退款
   - ⚠️ 出發前務必上 [skytrek.co.nz](https://www.skytrek.co.nz/) 確認當日天候營運狀態（至少提前1小時查看）
   - 🎒 攜帶：保暖衣物、帽子、防曬、太陽眼鏡、有包覆腳踝的鞋（不可穿露趾鞋）、手機（供check-in與照片購買）
+  - 📝 **出發前每位飛行者各自完成線上報到（Online Check-In）**，連結在媽媽信箱的 SkyTrek 確認信內，可縮短現場報到時間
+  - 🅿️ 店門口無停車位，市中心只有短時停車；官方建議停 Stanley St 與 Ballarat St 路口或 Boundary Street 停車場（步行 3–4 分鐘）
   - ⚖️ 體重上限120kg／人（12月適用6月-3月標準，含衣物鞋子重量），超重恕不退款
   - 💰 3人合計**HK$5,485.30**（約**NZ$1,187.60**，匯率約0.2165，實際以信用卡帳單為準）；信用卡刷卡另收2%手續費
   - ⚠️ 取消政策：出發前48小時以上取消免費；48-24小時前取消收50%費用；24小時內取消收全額費用；天候取消可改期或退款
@@ -161,12 +178,15 @@
   - ⏰ 全年無休 07:00–02:30
   - ⚠️ **不接受座位訂位**，現場常需排隊20-60分鐘，取餐再等約20-30分鐘；建議電話先點餐再到店取（可跳過排隊），或避開尖峰（中午/晚餐時段），選下午時段人潮較少
   - 🔗 [官網 fergburger.com](https://www.fergburger.com/)
-- 🏨 住宿：**Awa Stunning Riverview Apartment**（Arthurs Point, Queenstown）　`📌已訂`
+- 🏨 住宿：**Awa Stunning Riverview Apartment**（Apt 16, 5 Powder Lane, Arthurs Point 9371；地圖上為 5 Powder Terrace）　`📌已訂`
   - 連住3晚，HKD$13,196.68（付款排程2026/11/15扣款），Divine Property Management，Airbnb確認碼HMHYH9EF3C
+  - ⏰ 入住 12/23 15:00 後／退房 12/26 10:00 前；房東電話 +64 21 242 3027（Airbnb 確認信）；入住方式請留意房東在 Airbnb App 的訊息
 
 ### Day 6｜12/24（四，平安夜）｜TSS Earnslaw 恩斯洛號＋Walter Peak 高地 BBQ 晚餐（連住第 2 晚）
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-45.033486,168.657923&travelmode=driving)
-- 上午／下午：皇后鎮自由活動
+- 09:30–10:30 ⭐ **推薦**（自費）：**Shotover Jet 噴射快艇**（Gorge Road, Arthurs Point，就在住處旁；官方 2023 牌價成人 NZ$159，需預約）——12/24 有營業、**聖誕節公休**，要玩只能排今天
+- 11:00–12:00 ⭐ **推薦**：**Queenstown Gardens 湖濱花園**（市中心旁半島，免費，環湖步道約 2 km／30–60 分鐘，平坦；有免費飛盤高爾夫）——走完到午餐的 Steamer Wharf 很近
+- 下午：回住處休息、採買 Day7 備案食材
 - 🍽️ 午餐：👍 **The Public Kitchen & Bar**（Steamer Wharf 湖景早午餐，Google 4.3★逾1,800則評論）
   - 📍 地址：Ground Floor, Steamer Wharf, Beach Street, Queenstown（與晚上TSS Earnslaw報到處同一區域，用餐後不用移動）
   - ⏰ 每日12:00–打烊（不同來源時段略有出入，建議出發前一週再次致電 +64 3 442 5969 確認）
@@ -187,7 +207,7 @@
 ### Day 7｜12/25（五，聖誕節）｜皇后鎮經典體驗（連住第 3 晚）
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-45.028310,168.656123&travelmode=driving)
 - ⚠️ 聖誕節當天部分商店/景點縮短營業，出發前先確認開放時間
-- 上午：皇后鎮自由活動、湖濱散步
+- 09:30–12:00 ⭐ **推薦**：**Lake Hayes Walkway 海斯湖環湖步道**（Lake Hayes Pavilion 停車，市區開車約 15–20 分鐘；全程約 8 km、2–3 小時，平坦，免費，可走一段折返）——聖誕節付費景點多公休，戶外步道不受影響
 - 🍽️ 午餐：皇后鎮湖濱咖啡館、👍 **Patagonia Chocolates**（人氣冰淇淋/巧克力甜點），或 👍 **Erik's Fish and Chips**（在地人推薦炸魚薯條，Google 4.4★逾1,500則評論，紐西蘭藍鱈魚現點現炸，可外帶到湖邊野餐）——三選一，以聖誕節當日營業與預訂狀況為準
   - Erik's 📍地址：13 Earl Street, Queenstown（訂正：非坊間流傳的「1 Earl St」）；⏰ 一般為11:30–21:00（依季節略有調整，聖誕節當天營業時間請以現場公告為準）；💰 NZD 15-25／人
 - 下午：持續自由活動
@@ -229,14 +249,16 @@
 - 約17:45 Cromwell → Wanaka
   - 🚗 約 55 分鐘｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Cromwell&destination=Wanaka&travelmode=driving)
 - 約18:45 抵達 Wanaka
-- 🍽️ 晚餐：瓦納卡湖畔餐廳（時間會比原計畫晚，建議約19:00–19:30後）
+- 🍽️ 晚餐（約19:00）⭐ **推薦**（建議訂位）：**Francesca's Italian Kitchen**（93 Ardmore Street，約 12:00–15:00、17:00–21:00，03 443 5599）——Wanaka 人氣義式餐廳、列入米其林指南，可訂位，節禮日晚上較保險
 - 🏨 住宿：**Archway Motels & Chalets**（64 Hedditch Street, Wanaka）　`📌已訂`
   - 標準家庭兩臥室公寓，2晚共TWD48,660（Trip.com訂單編號1359047394878824），12/24 14:00前可免費取消
+  - ⏰ 入住 12/26 14:00 後／退房 12/28 08:30–10:00；電話 +64 3 443 7698；21:00 後才到需提前 2 天以電話或 Email 通知；辦理入住者須年滿 21 歲
 
 ### Day 9｜12/27（日）｜瓦納卡悠閒日
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-44.697460,169.161550&waypoints=-44.698354,169.117564&travelmode=driving)
 - 上午：That Wanaka Tree 打卡、湖濱步道
-- 🍽️ 午餐：瓦納卡湖濱咖啡館
+- 10:00–11:30 ⭐ **推薦**：**Mount Iron Track 鐵山步道**（SH84 路旁停車場出發，環線約 4.5 km／約 1.5 小時，DOC 管理，免費）——山頂 360 度看 Wanaka 湖與 Hawea 湖，下山順路到 Puzzling World
+- 🍽️ 午餐 ⭐ **推薦**：**Big Fig**（105 Ardmore Street，不收訂位，約 08:00–20:30）——湖畔人氣家庭餐館，出餐快適合隨到隨吃
 - 下午：自由活動（可選 Puzzling World）　`📌待訂／自由參加`
   - 🎟️ [官方預訂 Puzzling World](https://www.puzzlingworld.co.nz/)
   - 📍 地址：188 Wanaka-Luggate Hwy, Wanaka 9382
@@ -248,6 +270,7 @@
 
 ### Day 10｜12/28（一）｜瓦納卡 → 庫克山（沿途打卡＋胡克谷健行）
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-43.719679,170.093068&waypoints=-44.588260,169.643079%7C-44.291073,170.084496&travelmode=driving)
+- ⚠️ **12/28（一）為節禮日補假（Boxing Day 落在週六，順延至週一）**：部分店家公休或加收約 15% 假日附加費
 - 09:00 從 Wanaka 出發，前往 Lindis Pass Summit 觀景台（金黃色高原草丘經典景觀），短停拍照
   - 🚗 [Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Wanaka&destination=Lindis+Pass+Summit&travelmode=driving)
 - Lindis Pass → Twizel（經 Omarama）
@@ -267,7 +290,7 @@
 
 ### Day 11｜12/29（二）｜塔斯曼冰河直升機健行 → 蒂卡波湖
 - 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-44.0034,170.4775&waypoints=-43.733163,170.093722%7C-43.766692,170.133431%7C-44.088992,170.135856&travelmode=driving)
-- 上午：Mt Cook Village 自由活動（悠閒早晨，無固定行程）
+- 09:30–10:45 ⭐ **推薦**：**Kea Point Track**（White Horse Hill 停車場來回約 1 小時；從村內遊客中心出發約 2 小時，DOC）——平緩短程，終點觀景台看 Aoraki/Mt Cook、Mueller 冰河湖、Mt Sefton；下午要冰河健行，早上走輕鬆的
 - 🍽️ 11:30–12:30 午餐：**Hermitage Hotel Alpine Restaurant**（飯店一樓自助餐廳，看山景）
   - ⚠️ 原排的 Old Mountaineers' Café **週一、週二公休**，12/29 剛好是週二，故改到此處用餐
   - 💡 飯店內也有 Sir Edmund Hillary Café & Bar 可選（較快速的簡餐/咖啡選項）
@@ -276,6 +299,7 @@
 - 13:00 check-in，**Tasman Glacier Heli-Hike**（Alpine Guides）　`📌已訂`
   - ⏰ 建議提前15分鐘抵達報到
   - 4人合計NZ$3,980（NZ$995/人），Alpine Guides訂單編號**RQQCT97**
+  - 💳 **尚未付款**：確認信顯示 Balance NZ$3,980，於當天報到時刷卡（業者若擔心天候會在前一天聯絡）；電話 +64 3 435 1834
   - 🎟️ [官方預訂 Alpine Guides](https://alpineguides.co.nz/tasman-glacier-heli-hike)
   - ⏰ 總時長約 3 小時：2 趟直升機航程＋最多 2 小時冰上健行（配發冰爪、健行杖、保暖衣物），約 16:00 結束
   - ⚠️ 高度依賴天氣，可能臨時取消；取消政策：24小時內取消（若天候允許出團）需全額付款；若因天候取消——航班取消全額退款／冰上不到1小時退20%／冰上滿1小時以上不退款
@@ -303,14 +327,16 @@
   - 💰 上山道路需支付約 NZ$14／車通行費（可併入停車／雜費預算）
   - ⚠️ 道路與 Astro Café 開放時段可能季節性調整，出發前再確認：[UC Mt John 資訊](https://www.canterbury.ac.nz/research/about-uc-research/enabling-infrastructure/field-stations/mt-john-observatory-field-station/visit-the-observatory)｜[Astro Café 資訊](https://www.mackenzienz.com/visit/astro-cafe/)
   - 💡 這是白天**自行開車**上山的觀景公路，跟本日晚上的觀星團（由業者接駁）是兩件不同的事，請勿混淆
-- 🍽️ 午餐：湖畔咖啡館，或 Astro Café 山頂簡餐
-- 下午：自由活動（獨木舟租借、湖濱野餐、採買隔日路上零食）
-- 🍽️ 晚餐：👍 **Kohan Restaurant**（蒂卡波湖畔人氣日式料理，湖景座位需提前訂位，需在22:45觀星團出發前用完餐），或 🛒 超市採買自煮
+- 🍽️ 午餐：**Astro Café**（Mt John 山頂，Dark Sky Project 官網：10:00–15:00，最後點餐 14:30；上山道路 NZ$14/車、可付現或刷卡；天候不佳時關閉），或湖畔咖啡館
+- 14:00–16:30 ⭐ **推薦**（自費）：**Tekapo Springs 溫泉**（Mt John 山腳 Lakeside Drive；夏季約 10:00/11:00–19:00，成人約 NZ$40 上下，泳衣毛巾可租；價格以官網為準）——晚上觀星到半夜，下午泡湯補體力
+- 16:30–18:00：湖畔散步、採買隔日零食，或車上小睡
+- 🍽️ 晚餐：👍 **Kohan Restaurant**（6 Rapuwai Lane，週日公休、12/30 週三有營業，+64 3 680 6688；蒂卡波湖畔人氣日式料理，與觀星集合點同一條路，湖景座位需提前訂位，需在22:45觀星團出發前用完餐），或 🛒 超市採買自煮
 - 22:45：**Silver River Stargazing Experience**（蒂卡波湖銀河觀星體驗，透過Klook訂購）　`📌已訂`
   - 4人合計HK$2,367.4（含Satisfaction Guarantee保障方案），Klook訂單編號**ZPU276679**
   - 📍 集合地點：**12 Rapuwai Lane, Lake Tekapo**（⚠️與Dark Sky Project的1 Motuariki Lane不同，是不同業者的私人農場觀星點，有免費接駁）
   - 內容：14吋望遠鏡觀測＋肉眼觀星導覽，小團體（上限10人），附贈保暖外套與個人合照
-  - ⏰ 建議提前15-20分鐘報到
+  - ⏰ **Klook 憑證寫明 22:30 集合**（接送地點：Kiwi Treasures／Lake Tekapo Information Centre，12 Rapuwai Lane），全程約 1 小時 15 分；現場出示 Klook 電子憑證（憑證號見本機列印版預訂總整理）
+  - ⚠️ 12/29 22:45 前可免費取消；業者電話 +64 3 680 6866／+64 27 900 0335
 - 觀星結束後：Lake Tekapo → Fairlie 住處（⚠️ 深夜駕駛，出發前務必確認清醒程度、必要時換手）
   - 🚗 約 40 分鐘｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Lake+Tekapo&destination=Fairlie&travelmode=driving)
 - 🏨 住宿：Modern Comfort | Fairlie, Mackenzie Country（同 Day11）
@@ -326,12 +352,14 @@
 - 14:00 Geraldine → Christchurch
   - 🚗 約 1h20m｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Geraldine&destination=Christchurch&travelmode=driving)
 - 下午：抵達基督城，入住、稍作休息
-- 🍽️ 晚餐：基督城跨年晚餐（建議提前訂位，跨年夜熱門餐廳容易客滿）
+- 🍽️ 晚餐（17:30–19:00）⭐ **推薦**（需訂位）：**Dux Dine**（28 Riccarton Road，週四約 11:00–20:00，03 348 1436）——住處與 Hagley Park 都在 Riccarton 一帶，吃完步行去跨年；跨年夜營業時間請先電話確認
 - 晚間：🎆 **North Hagley Park 跨年活動**（Christchurch City Council 主辦，近年皆固定在此舉辦的免費年度活動；本次跨年〔迎接2027〕的官方場次細節通常要到10–11月才會公告，目前先依往年模式規劃，出發前請上 [CCC官網](https://ccc.govt.nz/news-and-events/whats-on/) 再次確認實際時間與內容）
   - 往年模式參考：16:00–19:00 親子倒數場，20:00–00:00 主舞台音樂演出，00:00 煙火秀
   - ⚠️ 往年皆為全程禁菸禁電子菸禁酒（24小時酒精管制），入場截止時間以當年公告為準
   - 💡 隔天（Day14）若想追元旦日出，這裡結束後幾乎沒有睡眠時間可以休息，請提前決定要不要熬夜接著去看日出（見 Day14）
 - 🏨 住宿：**Gateway to Hagley Park - 2 Bed w/Carpark**（70 Brockworth Place unit 5, Riccarton）　`📌已訂`
+  - ⏰ **入住時段 12/31 15:00–18:30**／退房 1/3 10:00；電子門鎖，密碼於抵達前 17 小時傳送；房東電話 +64 21 0808 9514
+  - 💳 確認信寫明由 Booking.com 自動扣款（2026/9 寄信時顯示待付），出發前請在 Booking.com App 確認已扣款
   - 連住3晚，兩臥室公寓，HK$6,412.18（約NZD1,356.04，Booking.com訂單編號5345513694），2026/12/25 23:59前可免費取消；離Hagley Park步行約5分鐘，避開CBD跨年人潮同時能看煙火
   - [Booking.com 搜尋](https://www.booking.com/searchresults.html?ss=Christchurch%2C+New+Zealand) ｜ [Airbnb 搜尋](https://www.airbnb.com/s/Christchurch--New-Zealand/homes)
 
@@ -352,7 +380,8 @@
   - ⚠️ 全程約45分鐘，行程可能受天候影響
 - 約11:45起：導覽結束，視體力與時間可留下來看鰻魚餵食（11:50）、暹羅吉本斯餵食（12:45）、凱亞餵食（13:00），皆免費含於門票內
 - 🍽️ 午餐：園區內或自備三明治
-- 下午：若還有體力，可加碼市區 Avon River 撐篙（NZ$22.90/人，30分鐘，選配不強制）；或直接回市區逛街／Hagley Park 休息，為隔天 Akaroa 一日遊養精蓄銳
+- 14:30–15:30 ⭐ **推薦**：**Pūtaringamotu／Riccarton Bush 原生林步道**（16 Kahu Road，免費，約 900 m 平坦步道，近住處）——市區少見的原生林保護區；⚠️ 曾因更換木棧道封閉，出發前上 riccartonhouse.co.nz 確認
+- 備案：若還有體力，可加碼市區 Avon River 撐篙（NZ$22.90/人，30分鐘，選配不強制）；或直接回市區逛街／Hagley Park 休息，為隔天 Akaroa 一日遊養精蓄銳
 - 🍽️ 晚餐：🛒 超市採買自煮（避開假日附加費）
 - 🏨 住宿：Gateway to Hagley Park（同 Day13）
 
@@ -376,18 +405,18 @@
 - ⚠️ **若選 Nature Cruise（賞豚遊船）**：可保留下方原 10:30-12:30 時段與午餐、散步、15:30 回程的時間軸
 - ⚠️ **若選 Swimming with Dolphins（海豚共游）**：約 14:00 結束，午餐、小鎮散步與回程須改為「**14:00 後彈性安排**」，不可沿用 12:30 結束的時間軸
 - ✅ **若不參加賞豚遊船**：全天完全彈性，可自行安排法式小鎮散步、Hilltop、The Giant's House 的順序與時間，不受任何船班時段限制
-- 🍽️ 午餐：👍 Akaroa 港邊咖啡館（法式甜點、海鮮輕食）——賞豚遊船方案適用原 12:30 後時段；海豚共游方案請改為 14:00 後彈性安排
+- 🍽️ 午餐 ⭐ **推薦**：**Bully Hayes**（57 Beach Road, Akaroa，每天約 08:00–20:00）——港邊餐廳，旅遊指南推薦海鮮巧達湯，假日也有營業——賞豚遊船方案適用原 12:30 後時段；海豚共游方案請改為 14:00 後彈性安排
 - 下午：小鎮法式建築街區散步、Akaroa Lighthouse 燈塔拍照——海豚共游方案請改為 14:00 後彈性安排
   - 💡 **彈性選項：The Giant's House**（Akaroa 鎮中心，不繞路）——馬賽克雕塑花園，開放 11:00–16:00，NZ$35/人；選 Nature Cruise（12:30結束）下午空檔剛好排得進去，選海豚共游（14:00結束）時間會比較趕
 - 15:30 Akaroa → Christchurch（賞豚遊船方案適用；海豚共游方案請彈性調整回程時間）
   - 🚗 約 1h40m｜[Google Maps 導航](https://www.google.com/maps/dir/?api=1&origin=Akaroa&destination=Christchurch&travelmode=driving)
-- 🍽️ 晚餐：基督城市區餐廳（最後一晚，可挑一家還沒吃過的口袋名單）
+- 🍽️ 晚餐（最後一晚）⭐ **推薦**：**Little High Eatery**（255 St Asaph Street，每天約 11:00–22:00，免訂位）——市中心美食廣場、多家家族攤位，4 人可各點所好，假日不必搶訂位
 - 🏨 住宿：Gateway to Hagley Park（同 Day13/14）
 
 ### Day 16｜1/3（日）｜收拾行李 → 還車 → 搭機返台
-- 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-43.489147,172.539255&travelmode=driving)
+- 🗺️ [開啟本日完整路線（多站導航，起點為你目前位置）](https://www.google.com/maps/dir/?api=1&destination=-43.4985637,172.5432637&travelmode=driving)
 - 上午：早餐後退房、打包行李
-- 10:45–11:00 前：完成加油與還車（記得拍照存證油量與車況）
+- 10:45–11:00 前：加油（取還同油）後到 **Apex 租車站（28 Ron Guthrie Road）**還車，再搭 Apex 接駁車到機場航廈（預約還車時間最晚 12:30；記得拍照存證油量與車況）
 - 最晚 11:20：抵達 Christchurch Airport
 - 🍽️ 機場用餐，或自備簡便食物
 - ✈️ **回程航班（國泰航空，經香港轉機）**
@@ -415,8 +444,8 @@
 | Willowbank Guided Native Tour（4 位成人） | 54 | 216 | `📌已訂`；已含門票，11:00-11:45場次，保證看到奇異鳥 |
 | Coronet Peak 飛行傘（SkyTrek，3人參加） | 約396 | 約1,187.60（3人） | `📌已訂`；訂單#16574545，HK$5,485.30換算（約0.2165匯率） |
 | NZeTA＋IVL（官方 App，4 人） | 117 | 468 | `📌已訂`；2026/12/5已申請並付款，參考編號見下方 |
-| 租車 SUV（GO Rentals，Toyota Highlander Hybrid） | — | 約3,822（HK$16,107） | `📌已訂`；訂單編號777593016，含Zero Excess全險，匯率約0.2373，實際以信用卡帳單為準 |
-| **3.1 小計** | — | **約 13,632** | 不含燃油、停車、餐食；已依租車實際訂單金額調整 |
+| 租車 SUV（Apex，Hyundai Santa Fe 或類似） | — | 約3,476（TWD61,932） | `📌已訂`；Booking.com訂單716847727（Apex確認碼4224601），含RentalCover Full Protection；以Trip.com報價匯率NZD1,000≈TWD17,816換算，實際以信用卡帳單為準 |
+| **3.1 小計** | — | **約 13,286** | 不含燃油、停車、餐食；已依租車實際訂單金額調整 |
 
 ### 3.2 加入燃油、停車與全程餐食後
 
@@ -425,7 +454,7 @@
 | 燃油 | 500–700 | 規劃預留 |
 | 停車 | 200–350 | 規劃預留，含 Milford、Queenstown 等地 |
 | 餐食與超市採買 | 3,000–4,500 | 規劃預留；Walter Peak 晚餐已計入 3.1，不重複計算 |
-| **累計總額（3.1＋3.2）** | **約 17,332–19,182** | 不含國際機票、15 晚住宿與旅遊保險；Day7晚餐已含於Skyline套票，3.2的餐食預算可視為留有餘裕 |
+| **累計總額（3.1＋3.2）** | **約 16,986–18,836** | 不含國際機票、15 晚住宿與旅遊保險；Day7晚餐已含於Skyline套票，3.2的餐食預算可視為留有餘裕 |
 
 ### 3.4 自由參加活動（未計入任何總額，依實際參加人數另計）
 
@@ -453,11 +482,11 @@
 
 ### 🚗 租車須知
 - **靠左行駛**：圓環 (roundabout) 需讓右方來車先行。
-- **國際駕照**：台灣駕照正本 + 國際駕照 (IDP)，兩者缺一不可。
-- **全險 Zero Excess**：南島山路、碎石路、野生動物夜間出沒意外率較高，強烈建議加保。
-- **租車公司**：GO Rentals（Toyota Highlander Hybrid，訂單編號777593016），基督城機場 Off Airport 需搭接駁車取車，非航廈內直接取車。
+- **國際駕照**：台灣駕照正本 + 國際駕照 (IDP)，兩者缺一不可（✅ 已辦妥）。
+- **保險**：已透過 Booking.com 加購 RentalCover Full Protection（第三方全險，先付自負額再申請理賠）；Apex 合約自負額車損／竊盜各 NZ$5,000。
+- **租車公司**：Apex（Hyundai Santa Fe 或類似，Booking.com 訂單 716847727／Apex 確認碼 4224601），租車站在機場外 28 Ron Guthrie Road，取還車都要搭 Apex 接駁車；主要駕駛為爸爸，押金必須刷爸爸本人名下的實體信用卡。
 - **4人輪替排班建議**：Day3（約6h）等中長途日，建議每 1.5-2 小時換手一次。
-- **租車天數為 16 天**：記得跟租車公司確認總天數與總費用是否已依還車日期（1/3）更新報價。
+- **租期 15 天**：12/19 14:30 取車 → 1/3 12:30 前還車；燃油「取還同油」，還車前記得加油。
 - 加油站在偏遠地區（Te Anau、Tekapo 等）較少，油量剩 1/2 就找機會加滿。
 
 ### 🛂 入境與行前文件（4 位皆為台灣護照旅客）
@@ -540,12 +569,11 @@
 
 > 在 Organic Maps 或 Google Maps 的搜尋框輸入「搜尋關鍵字」即可找到該地點；搜不到時改輸入「地址」。
 > 座標已用 OpenStreetMap 逐點核對，商家地址另以官網或至少一個獨立網站交叉確認。同一住宿連住多晚只列一次。
-> ⚠️ 皇后鎮 Airbnb（Awa Stunning Riverview Apartment）的確切門牌只在 Airbnb App 的預訂詳情裡，確認信中沒有，出發前請打開 App 抄下。
-> ⚠️ 租車取車／還車地點依最終租車公司而定，下表暫列機場航廈。
 
 | Day | 地點 | 搜尋關鍵字 | 地址 |
 |---|---|---|---|
-| 1 | Christchurch Airport | `Christchurch Airport Terminal` | Durey Road, Christchurch Airport 8053（機場航廈；租車取車點依最終租車公司而定） |
+| 1 | Christchurch Airport | `Christchurch Airport Terminal` | Durey Road, Christchurch Airport 8053（機場航廈；出 1 號或 2 號門搭 Apex 接駁車） |
+| 1 | Apex 租車站（取車） | `28 Ron Guthrey Road Christchurch` | Apex, 28 Ron Guthrie Road, Christchurch 8053（地圖上拼作 Ron Guthrey Road；接駁車往返機場） |
 | 1 | Riverside Market | `Riverside Market Christchurch` | 96 Oxford Terrace, Christchurch Central 8011 |
 | 1 | Luxury 2 Bedroom CBD Apartment with Free Parking | `64 Kilmore Street Christchurch` | 64 Kilmore Street, Christchurch 8013（The Spire 大樓） |
 | 2 | Timaru / Caroline Bay | `Caroline Bay Timaru` | Caroline Bay, Timaru（海灣公園，非單一門牌） |
@@ -556,9 +584,10 @@
 | 2 | Tyne above Town | `75 Tyne Street Oamaru` | 75 Tyne Street, Oamaru |
 | 3 | Baldwin Street Dunedin | `Baldwin Street Dunedin` | Baldwin Street, North East Valley, Dunedin（從North Road路口往上走） |
 | 3 | Dunedin Railway Station | `Dunedin Railway Station` | 22 Anzac Avenue, Dunedin |
-| 3 | Mataura Falls | `Mataura Bridge` | Bridge Street, Mataura（站在SH1橋上往北看瀑布） |
 | 3 | Gore | `Gore New Zealand` | Gore 市中心 |
+| 3 | Trevor the Trout（Gore 巨型鱒魚雕像） | `Trevor the Trout` | Medway Street, Gore |
 | 3 | FreshChoice Te Anau（超市） | `FreshChoice Te Anau` | 5 Milford Crescent, Te Anau 9600 |
+| 3 | Te Anau Bird Sanctuary（Punanga Manu o Te Anau） | `Te Anau Bird Sanctuary` | Te Anau 湖畔（Lake 2 Lake Trail 旁，DOC 遊客中心南方約 1 公里） |
 | 3 | RealNZ Visitor Centre Te Anau（Glowworm Caves 出發碼頭） | `RealNZ Visitor Centre Te Anau` | 85 Lakefront Drive, Te Anau |
 | 3 | The Village Inn Hotel Te Anau | `The Village Inn Te Anau` | 24 Mokoroa Street, Te Anau |
 | 4 | Mirror Lakes | `Mirror Lakes` | SH94 Milford Road 路旁停車場 |
@@ -568,12 +597,11 @@
 | 5 | Devil's Staircase Lookout | `Devil's Staircase Lookout` | Kingston Road（SH6）, Wye Creek 湖畔觀景台 |
 | 5 | SkyTrek Desk (Coronet Peak Paragliding) | `45 Camp Street Queenstown` | 45 Camp Street, Queenstown（Ziptrek店內一樓） |
 | 5 | Fergburger | `Fergburger` | 42 Shotover Street, Queenstown |
-| 5 | Awa Stunning Riverview Apartment | `Arthurs Point` | Arthurs Point（確切門牌請看Airbnb App預訂詳情；房東Divine Property Management +64 21 242 3027） |
+| 5 | Awa Stunning Riverview Apartment | `5 Powder Terrace Arthurs Point` | Apt 16, 5 Powder Lane, Arthurs Point 9371（Airbnb 寫 Powder Lane，地圖上為 5 Powder Terrace，Gantley's Tavern 旁；房東 Divine Property Management +64 21 242 3027） |
 | 6 | TSS Earnslaw Steamer Wharf | `RealNZ Visitor Centre Queenstown` | 88 Beach Street, Queenstown（Steamer Wharf，RealNZ櫃檯報到） |
 | 6 | The Public Kitchen & Bar | `Public Kitchen & Bar Queenstown` | Ground Floor, Steamer Wharf, Beach Street, Queenstown |
 | 6 | Walter Peak High Country Farm | `Walter Peak（搭船前往，不需導航）` | Colonel's Homestead, Walter Peak（湖對岸，只能搭TSS Earnslaw抵達） |
 | 6 | FreshChoice Queenstown（超市） | `FreshChoice Queenstown` | 64 Gorge Road, Queenstown |
-| 6 | Awa Stunning Riverview Apartment | `Arthurs Point` | Arthurs Point（確切門牌請看Airbnb App預訂詳情） |
 | 7 | Skyline Queenstown | `Skyline Queenstown` | 53 Brecon Street, Queenstown（纜車下站） |
 | 7 | Patagonia Chocolates | `Patagonia Chocolates Queenstown` | 2 Rees Street（The Mall轉角）, Queenstown |
 | 7 | Erik's Fish and Chips | `Erik's Fish and Chips` | 13 Earl Street, Queenstown |
@@ -615,7 +643,7 @@
 | 15 | Akaroa 法式小鎮中心 | `Akaroa` | Rue Lavaud／Beach Road 一帶（鎮中心港邊） |
 | 15 | The Giant's House | `The Giant's House Akaroa` | 68 Rue Balguerie, Akaroa（官方門牌；部分網站寫70） |
 | 15 | Black Cat Cruises 報到處（61 Beach Road） | `61 Beach Road Akaroa` | 61 Beach Road, Akaroa |
-| 16 | Christchurch Airport Rental Car Return | `Christchurch Airport Terminal` | Durey Road, Christchurch Airport 8053（還車點依最終租車公司而定） |
+| 16 | Apex 租車站（還車） | `28 Ron Guthrey Road Christchurch` | Apex, 28 Ron Guthrie Road, Christchurch 8053（最晚 12:30 還車，再搭接駁車到航廈） |
 
 ---
 狀態：**行程 V8 除錯與資料一致性最終校正完成**（旅客為 4 位成人）— Day3 車程改為「純駕駛6h15-6h30＋休息」、抵達時間改為16:00-16:30；Day10 明確標示09:00從Wanaka出發；Day11 冰河船後出發時間改為約13:30，避免與船程重疊；Day12 加註Mt John上山通行費約NZ$14/車與季節性開放提醒；Day14 南極中心訂票連結改為官方通用頁面（移除固定09:00時段參數）；峽灣套餐與Black Cat Cruises狀態標記統一改為`📌待訂`／`📌待選擇`，不再使用「已確認」字樣；其餘路線、日期、住宿城市與景點皆維持不變。
@@ -902,3 +930,52 @@
 - ⚠️ **仍待確認**：皇后鎮Airbnb確切門牌（Gmail確認信未載明，需看Airbnb App）；租車取還車地點待租車定案後更新。
 - 🆕 新增「七、📍導航搜尋關鍵字與地址總表」。
 - 其餘路線、日期、住宿、餐廳與已確認預訂皆維持不變。
+
+---
+
+**V42 Day3 移除 Mataura Falls，改為 Dunedin 直達 Gore 午餐**（2026-12-14）：
+- 🔴 **移除 Mataura Falls**：經路線計算（OSRM／OpenStreetMap），Dunedin → Te Anau 最快路線本來就直接穿過 Gore，Gore 不是繞路；Mataura 位於 Gore 以南約 13 公里，是唯一真正繞路的一站（多約 16 公里、純駕駛多約 15 分鐘，加停留約 30 分鐘）。瀑布已因工廠取水被炸小、兩岸為工廠建築（Te Ara、tripideas.nz），且 Day3 是全程車程最長的一天，故移除。
+- 🟡 **車程提醒**：OSRM 估算 Dunedin（Baldwin Street）→ Gore 純駕駛約 2h10m，比時間軸原寫的「Dunedin → 瀑布約 1h40m」長；移除 Mataura 後約 12:10 抵達 Gore，午餐時間較原規劃寬鬆，但仍建議 10:00 準時離開 Dunedin。
+- 🟢 同步更新：`nz_map_points.csv`（刪除該點）、`index.html`（地圖點、Day3 卡片與導航連結）、`紐西蘭南島行程表.md`、`紐西蘭南島行程手冊.html`（Day3 改為 Gore 午餐，移除瀑布照片）、第七節地址總表、離線地圖 KML。
+- 其餘路線、日期、住宿、餐廳與已確認預訂皆維持不變。
+
+---
+
+**V43 租車定案（Apex Santa Fe）、皇后鎮 Airbnb 確切地址、Day3 新增兩個順路點**（2026-12-14）：
+- 🔴 **租車改為 Apex｜Hyundai Santa Fe 或類似（大型SUV）**：Booking.com 訂單 **716847727**／Apex 確認碼 **4224601**，主要駕駛 Wen pin Hsu；12/19 14:30 取車 → 1/3 12:30 還車（15天）；Gmail 確認信顯示已付 **TWD61,932**（租金54,505＋RentalCover Full Protection 7,427）。原 GO Rentals（777593016）與 Trip.com EZU Highlander 訂單已由旅客取消。
+- 🔴 **取還車地點**：Apex 租車站在機場外 **28 Ron Guthrie Road, Christchurch 8053**（OpenStreetMap 拼作 Ron Guthrey Road，座標 -43.4985637, 172.5432637 與 OSM 上的 Apex 據點一致）；領行李後撥 0800 400 121 叫接駁車，航廈 1 或 2 號門出、Air New Zealand 標誌下方右側上車。地圖新增 Day1 取車點，Day16 還車點與導航終點改為 Apex 租車站。
+- 🟡 **取車單重點**：押金 NZ$200；自負額車損／竊盜各 NZ$5,000；取還同油；須出示回程機票、每位駕駛駕照＋國際駕照、主要駕駛本人名下實體晶片信用卡（需 PIN）；取車單行李標示「2大1小」為車款類別通用標示，已提醒現場確認行李廂。
+- 🟢 **預算重算**：租車由約 NZD3,822 改為約 **NZD3,476**（TWD61,932，以 Trip.com 報價匯率 NZD1,000≈TWD17,816 換算）；3.1 小計 13,632 → **13,286**；累計 17,332–19,182 → **16,986–18,836**（手冊合計 17,970–19,820 → 17,624–19,474）。
+- 🔴 **皇后鎮 Airbnb 地址**：Airbnb App 顯示 **Apt 16, 5 Powder Lane, Arthurs Point 9371**；OpenStreetMap 與房地產網站上該處路名為 **5 Powder Terrace**（A 棟為公寓），位於 Gantley's Tavern 旁約 130 公尺，與 Airbnb 地圖一致；座標由原本的地區中心點更新為 -44.9806436, 168.685615。
+- 🆕 **Day3 新增**：Gore「Trevor the Trout」巨型褐鱒雕像（Medway Street，OSM 查證；RNZ 2026/2 報導命名）、Te Anau 鳥類保護區（Punanga Manu o Te Anau，DOC 官網：白天開放、免費、有 takahē，近期調整部分物種與導覽）。
+- ✅ 國際駕照已辦妥、信用卡海外交易與 PIN 已確認。
+- 其餘路線、日期、住宿、餐廳與已確認預訂皆維持不變。
+
+---
+
+**V44 依 Gmail 確認信補齊入住／報到細節**（2026-12-14）：
+- 🟢 依各業者確認信補上（**未更動任何既有訂單編號**；旅客手動更新過的編號以既有資料為準，因部分新版確認信未轉寄到此信箱）：
+  - Day1 國泰訂位代號 DALR3W（妹妹的行前通知信）；Day1 Kilmore 公寓入住 15:00–24:00、退房 10:00、住宿電話。
+  - Day2 Tyne above Town 入住 16:00 後、退房 10:00 前。
+  - Day3–4 Village Inn 入住 15:00–21:00、退房 09:00–10:00、電話、酒店確認號 EXP-2552324010、房型 2 張大床、早餐另付 NZ$33/人。
+  - Day5 SkyTrek 線上報到與停車建議；Awa 入住 15:00 後、退房 10:00 前、房東電話。
+  - Day8 Archway 入住 14:00 後、退房 08:30–10:00、21:00 後抵達需提前 2 天通知、辦入住者須滿 21 歲。
+  - Day11 Heli Hike：確認信顯示 **尚未付款（Balance NZ$3,980），當天刷卡**。
+  - Day12 Silver River：Klook 憑證寫明 **22:30 集合**（Kiwi Treasures／Lake Tekapo Information Centre, 12 Rapuwai Lane）、12/29 22:45 前可免費取消。
+  - Day13 Gateway to Hagley：**入住時段 15:00–18:30**、電子門鎖密碼抵達前 17 小時傳送、房東電話、Booking.com 自動扣款需確認。
+- 🟢 另產出可列印的「紐西蘭預訂總整理.pdf」（含 Skyline／Klook 入場 QR），因含 PIN 與個資，不納入 git。
+- 其餘路線、日期、住宿、餐廳與已確認預訂皆維持不變。
+
+---
+
+**V45 補滿空檔：採用 17 項 ⭐推薦 景點與餐廳**（2026-12-14，旅客已同意全部採用）：
+- 🆕 依官方旅遊網站（fiordland.org.nz、lakewanaka.co.nz、christchurchnz.com、queenstownnz.co.nz、Southland NZ、Waitaki NZ、Dark Sky Project）、DOC、CCC 與店家頁面查證地址／營業時間後加入；各來源不一致處已在行程內註明，假日前一天請再確認：
+  - Day1 Christchurch Botanic Gardens；Day2 Steampunk HQ、晚餐 The Last Post（古蹟區多家餐廳週日公休）
+  - Day3 午餐 Table Talk Cafe（Gore）、晚餐 The Ranch Bar & Grill（須在 18:30 螢火蟲洞報到前吃完；The Fat Duck 週一、二公休）；Day4 晚餐 Bailiez（備案 Redcliff）
+  - Day5 午餐 Bespoke Kitchen；Day6 Shotover Jet（自費，聖誕節公休）、Queenstown Gardens；Day7 Lake Hayes Walkway
+  - Day8 晚餐 Francesca's Italian Kitchen；Day9 Mount Iron Track、午餐 Big Fig
+  - Day11 Kea Point Track；Day12 Astro Café 營業時間、Tekapo Springs、Kohan 地址更正為 6 Rapuwai Lane
+  - Day13 跨年晚餐 Dux Dine（需訂位）；Day14 Riccarton Bush（出發前確認步道開放）；Day15 午餐 Bully Hayes、晚餐 Little High Eatery
+- 🟡 **新增假日提醒**：12/26 Boxing Day 落在週六，**12/28（一）為補假**，部分店家公休或加收約 15% 附加費（另 12/25、12/26、1/1、1/2 亦為假日）。
+- 🗺️ 地圖新增 19 個點（座標皆以 OpenStreetMap Nominatim 查證），同步更新 `nz_map_points.csv`、`index.html`（day cards、餐點標籤、`tripMapPoints`）、`紐西蘭南島行程表.md` 與離線 KML；另產出列印版「紐西蘭全程行程表.pdf」。
+- 其餘路線、日期、住宿與已確認預訂皆維持不變；未更動任何既有訂單編號。
